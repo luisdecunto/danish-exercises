@@ -3314,236 +3314,236 @@
       "type": "multiple_choice",
       "text_id": "article_002",
       "level": "B1",
-      "question": "Spørgsmål om 'Det nye bageri er på alle foodies’ to do-liste. Og jeg forstår godt hvorfor' (tilpasses senere)",
+      "question": "Hvor ligger Kong Hans Bakery?",
       "options": [
-        "Mulighed 1",
-        "Mulighed 2",
-        "Mulighed 3",
-        "Mulighed 4"
+        "På Østerbro i København",
+        "I centrum af København",
+        "På Vesterbro i København",
+        "I Aarhus"
       ],
       "correct": 0,
-      "explanation": "Forklaring tilpasses baseret på artikel indhold"
+      "explanation": "Bageriet ligger på Øster Farimagsgade 18, Kbh. Ø, hvilket er på Østerbro i København."
     },
     {
       "id": "ex_222",
       "type": "multiple_choice",
       "text_id": "article_002",
       "level": "B1",
-      "question": "Spørgsmål om 'Det nye bageri er på alle foodies’ to do-liste. Og jeg forstår godt hvorfor' (tilpasses senere)",
+      "question": "Hvad er Kong Hans Bakery et knopskud fra?",
       "options": [
-        "Mulighed 1",
-        "Mulighed 2",
-        "Mulighed 3",
-        "Mulighed 4"
+        "En tostjernet michelinrestaurant",
+        "Et fransk bageri",
+        "Et økologisk bageri",
+        "En konditorskole"
       ],
       "correct": 0,
-      "explanation": "Forklaring tilpasses baseret på artikel indhold"
+      "explanation": "Kong Hans Bakery er et knopskud fra Kong Hans Kælder, en tostjernet michelinrestaurant."
     },
     {
       "id": "ex_223",
       "type": "multiple_choice",
       "text_id": "article_002",
       "level": "B1",
-      "question": "Spørgsmål om 'Det nye bageri er på alle foodies’ to do-liste. Og jeg forstår godt hvorfor' (tilpasses senere)",
+      "question": "Hvad kan man købe i Kong Hans Bakery?",
       "options": [
-        "Mulighed 1",
-        "Mulighed 2",
-        "Mulighed 3",
-        "Mulighed 4"
+        "Kager, brød og sandwich",
+        "Kun kager",
+        "Kun brød",
+        "Kun kaffe"
       ],
       "correct": 0,
-      "explanation": "Forklaring tilpasses baseret på artikel indhold"
+      "explanation": "I bageriet kan man købe både fransk konditorkunst, danske kager, surdejsbaguette og sandwich med laks."
     },
     {
       "id": "ex_224",
       "type": "multiple_choice",
       "text_id": "article_002",
       "level": "B1",
-      "question": "Spørgsmål om 'Det nye bageri er på alle foodies’ to do-liste. Og jeg forstår godt hvorfor' (tilpasses senere)",
+      "question": "Hvad koster en latte i bageriet?",
       "options": [
-        "Mulighed 1",
-        "Mulighed 2",
-        "Mulighed 3",
-        "Mulighed 4"
+        "52 kroner",
+        "35 kroner",
+        "58 kroner",
+        "29 kroner"
       ],
       "correct": 0,
-      "explanation": "Forklaring tilpasses baseret på artikel indhold"
+      "explanation": "En latte koster 52 kroner og bliver lavet på bønner fra La Cabra."
     },
     {
       "id": "ex_225",
       "type": "multiple_choice",
       "text_id": "article_002",
       "level": "B1",
-      "question": "Spørgsmål om 'Det nye bageri er på alle foodies’ to do-liste. Og jeg forstår godt hvorfor' (tilpasses senere)",
+      "question": "Hvad var der, da bageriet åbnede?",
       "options": [
-        "Mulighed 1",
-        "Mulighed 2",
-        "Mulighed 3",
-        "Mulighed 4"
+        "Lang kø ned ad gaden",
+        "Kun få gæster",
+        "En festlighed",
+        "En konkurrence"
       ],
       "correct": 0,
-      "explanation": "Forklaring tilpasses baseret på artikel indhold"
+      "explanation": "Der var en lang kø ned ad gaden, da Kong Hans Bakery slog dørene op."
     },
     {
       "id": "ex_226",
       "type": "multiple_choice",
       "text_id": "article_002",
       "level": "B2",
-      "question": "Spørgsmål om 'Det nye bageri er på alle foodies’ to do-liste. Og jeg forstår godt hvorfor' (tilpasses senere)",
+      "question": "Hvordan beskrives risalamande-kagen?",
       "options": [
-        "Mulighed 1",
-        "Mulighed 2",
-        "Mulighed 3",
-        "Mulighed 4"
+        "En snebold af hvid mousse med syltede kirsebær og marcipan",
+        "En simpel chokoladekage",
+        "En traditionel dansk kage",
+        "En fransk tærte med frugt"
       ],
       "correct": 0,
-      "explanation": "Forklaring tilpasses baseret på artikel indhold"
+      "explanation": "Risalamande-kagen beskrives som en snebold af hvid mousse dækket af en gnistrende coating på en rødglazet mousse med flere lag syltede kirsebær og marcipan."
     },
     {
       "id": "ex_227",
       "type": "multiple_choice",
       "text_id": "article_002",
       "level": "B2",
-      "question": "Spørgsmål om 'Det nye bageri er på alle foodies’ to do-liste. Og jeg forstår godt hvorfor' (tilpasses senere)",
+      "question": "Hvad er signaturserveringen hos Kong Hans Bakery?",
       "options": [
-        "Mulighed 1",
-        "Mulighed 2",
-        "Mulighed 3",
-        "Mulighed 4"
+        "En sirlig chokokage med solbærgelé",
+        "En spandauer med æbler",
+        "En risalamande-kage",
+        "En sandwich med laks"
       ],
       "correct": 0,
-      "explanation": "Forklaring tilpasses baseret på artikel indhold"
+      "explanation": "Signaturserveringen er den sirlige chokokage med en tynd sprød skal, chokoladeganache og en klat solbærgelé på toppen."
     },
     {
       "id": "ex_228",
       "type": "multiple_choice",
       "text_id": "article_002",
       "level": "B2",
-      "question": "Spørgsmål om 'Det nye bageri er på alle foodies’ to do-liste. Og jeg forstår godt hvorfor' (tilpasses senere)",
+      "question": "Hvorfor fik bageriet fem hjerter ifølge anmeldelsen?",
       "options": [
-        "Mulighed 1",
-        "Mulighed 2",
-        "Mulighed 3",
-        "Mulighed 4"
+        "God håndværk, delikate smage og rimelige priser",
+        "Den bedste beliggenhed i byen",
+        "Det mest moderne design",
+        "Den hurtigste service"
       ],
       "correct": 0,
-      "explanation": "Forklaring tilpasses baseret på artikel indhold"
+      "explanation": "Bageriet fik fem hjerter for godt håndværk, ualmindeligt delikate smage og priser der ikke er helt over månen."
     },
     {
       "id": "ex_229",
       "type": "multiple_choice",
       "text_id": "article_002",
       "level": "B2",
-      "question": "Spørgsmål om 'Det nye bageri er på alle foodies’ to do-liste. Og jeg forstår godt hvorfor' (tilpasses senere)",
+      "question": "Hvad nævnes som en svaghed ved bageriet?",
       "options": [
-        "Mulighed 1",
-        "Mulighed 2",
-        "Mulighed 3",
-        "Mulighed 4"
+        "Indretningen er jævn, og de ansatte virker nye",
+        "Priserne er for høje",
+        "Der er for lidt udvalg",
+        "Lokalet er for lille"
       ],
       "correct": 0,
-      "explanation": "Forklaring tilpasses baseret på artikel indhold"
+      "explanation": "Anmeldelsen nævner, at indretningen er til den jævne side, og at de ansatte bag disken virker helt nye i branchen."
     },
     {
       "id": "ex_230",
       "type": "multiple_choice",
       "text_id": "article_002",
       "level": "B2",
-      "question": "Spørgsmål om 'Det nye bageri er på alle foodies’ to do-liste. Og jeg forstår godt hvorfor' (tilpasses senere)",
+      "question": "Hvilken rolle spiller solbærgeléen i chokokagen?",
       "options": [
-        "Mulighed 1",
-        "Mulighed 2",
-        "Mulighed 3",
-        "Mulighed 4"
+        "Den tilfører syre der samler hele chokoorgiet",
+        "Den gør kagen sødere",
+        "Den er kun til dekoration",
+        "Den erstatter chokoladen"
       ],
       "correct": 0,
-      "explanation": "Forklaring tilpasses baseret på artikel indhold"
+      "explanation": "Solbærgeléen tilfører det skarpe svirp af syre, som samler hele chokoorgiet, ifølge anmeldelsen."
     },
     {
       "id": "ex_231",
       "type": "write_word",
       "text_id": "article_002",
       "level": "B1",
-      "question": "Udfyld: _______ (tilpasses baseret på artikel)",
-      "correct": "svar",
-      "hint": "Hint tilpasses"
+      "question": "Kong Hans Bakery ligger på _______ i København.",
+      "correct": "Østerbro",
+      "hint": "Et område i København der starter med Ø"
     },
     {
       "id": "ex_232",
       "type": "write_word",
       "text_id": "article_002",
       "level": "B1",
-      "question": "Udfyld: _______ (tilpasses baseret på artikel)",
-      "correct": "svar",
-      "hint": "Hint tilpasses"
+      "question": "Kaffen i bageriet er lavet på bønner fra _______.",
+      "correct": "La Cabra",
+      "hint": "En kaffebrenner fra Aarhus"
     },
     {
       "id": "ex_233",
       "type": "write_word",
       "text_id": "article_002",
       "level": "B1",
-      "question": "Udfyld: _______ (tilpasses baseret på artikel)",
-      "correct": "svar",
-      "hint": "Hint tilpasses"
+      "question": "Kong Hans Kælder har _______ michelinstjerner.",
+      "correct": "to",
+      "hint": "Antallet mellem én og tre"
     },
     {
       "id": "ex_234",
       "type": "write_word",
       "text_id": "article_002",
       "level": "B1",
-      "question": "Udfyld: _______ (tilpasses baseret på artikel)",
-      "correct": "svar",
-      "hint": "Hint tilpasses"
+      "question": "En sandwich med laks koster _______ kroner.",
+      "correct": "76",
+      "hint": "Et tal mellem 70 og 80"
     },
     {
       "id": "ex_235",
       "type": "write_word",
       "text_id": "article_002",
       "level": "B2",
-      "question": "Udfyld: _______ (tilpasses baseret på artikel)",
-      "correct": "svar",
-      "hint": "Hint tilpasses"
+      "question": "Bageriet viser både fransk konditorkunst og versioner af danske _______.",
+      "correct": "darlings",
+      "hint": "Et engelsk ord for 'yndlinge'"
     },
     {
       "id": "ex_236",
       "type": "write_word",
       "text_id": "article_002",
       "level": "B2",
-      "question": "Udfyld: _______ (tilpasses baseret på artikel)",
-      "correct": "svar",
-      "hint": "Hint tilpasses"
+      "question": "Spandaueren har en wienerdej så sprødbagt, at små _______ springer af.",
+      "correct": "ringe",
+      "hint": "Cirkulære former"
     },
     {
       "id": "ex_237",
       "type": "write_word",
       "text_id": "article_002",
       "level": "B2",
-      "question": "Udfyld: _______ (tilpasses baseret på artikel)",
-      "correct": "svar",
-      "hint": "Hint tilpasses"
+      "question": "Der er _______ i hele loftet, så man kan høre musikken og føre samtaler.",
+      "correct": "akustikplader",
+      "hint": "Plader der hjælper med lyden"
     },
     {
       "id": "ex_238",
       "type": "match_pairs",
       "text_id": "article_002",
       "level": "B2",
-      "question": "Match begreberne (tilpasses baseret på artikel)",
+      "question": "Match produkterne med deres priser",
       "pairs": [
         {
-          "left": "Begriff 1",
-          "right": "Bedeutung 1"
+          "left": "Spandauer",
+          "right": "35 kr."
         },
         {
-          "left": "Begriff 2",
-          "right": "Bedeutung 2"
+          "left": "Risalamande-kage",
+          "right": "58 kr."
         },
         {
-          "left": "Begriff 3",
-          "right": "Betydning 3"
+          "left": "Chokokage",
+          "right": "62 kr."
         },
         {
-          "left": "Begriff 4",
-          "right": "Betydning 4"
+          "left": "Laksesandwich",
+          "right": "76 kr."
         }
       ]
     },
@@ -3552,23 +3552,23 @@
       "type": "match_pairs",
       "text_id": "article_002",
       "level": "B2",
-      "question": "Match begreberne (tilpasses baseret på artikel)",
+      "question": "Match de franske konditorprodukter med deres beskrivelse",
       "pairs": [
         {
-          "left": "Begriff 1",
-          "right": "Bedeutung 1"
+          "left": "Paris-Brest",
+          "right": "Fransk konditorkunst"
         },
         {
-          "left": "Begriff 2",
-          "right": "Bedeutung 2"
+          "left": "Tropézienne",
+          "right": "Briochedej-tærte"
         },
         {
-          "left": "Begriff 3",
-          "right": "Betydning 3"
+          "left": "Surdejsbaguette",
+          "right": "Fransk brød"
         },
         {
-          "left": "Begriff 4",
-          "right": "Betydning 4"
+          "left": "Wienerdej",
+          "right": "Sprød lamineret dej"
         }
       ]
     },
@@ -3577,23 +3577,23 @@
       "type": "match_pairs",
       "text_id": "article_002",
       "level": "B2",
-      "question": "Match begreberne (tilpasses baseret på artikel)",
+      "question": "Match ingredienserne med den kage de hører til",
       "pairs": [
         {
-          "left": "Begriff 1",
-          "right": "Bedeutung 1"
+          "left": "Syltede kirsebær og marcipan",
+          "right": "Risalamande-kage"
         },
         {
-          "left": "Begriff 2",
-          "right": "Bedeutung 2"
+          "left": "Solbærgelé",
+          "right": "Chokokage"
         },
         {
-          "left": "Begriff 3",
-          "right": "Betydning 3"
+          "left": "Karamelliserede æbler",
+          "right": "Spandauer"
         },
         {
-          "left": "Begriff 4",
-          "right": "Betydning 4"
+          "left": "Færøsk laks",
+          "right": "Sandwich"
         }
       ]
     },
