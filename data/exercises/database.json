@@ -3602,236 +3602,236 @@
       "type": "multiple_choice",
       "text_id": "article_003",
       "level": "B1",
-      "question": "Spørgsmål om 'Hver femte dansker køber de sidste julegaver i weekenden' (tilpasses senere)",
+      "question": "Hvor mange danskere forventer at købe de sidste julegaver i weekenden?",
       "options": [
-        "Mulighed 1",
-        "Mulighed 2",
-        "Mulighed 3",
-        "Mulighed 4"
+        "Knap hver femte dansker",
+        "Hver tredje dansker",
+        "Halvdelen af alle danskere",
+        "Ni procent af danskerne"
       ],
       "correct": 0,
-      "explanation": "Forklaring tilpasses baseret på artikel indhold"
+      "explanation": "Ifølge artiklen forventer knap hver femte dansker at købe de sidste julegaver i weekenden."
     },
     {
       "id": "ex_242",
       "type": "multiple_choice",
       "text_id": "article_003",
       "level": "B1",
-      "question": "Spørgsmål om 'Hver femte dansker køber de sidste julegaver i weekenden' (tilpasses senere)",
+      "question": "Hvilken organisation har lavet analysen om julehandlen?",
       "options": [
-        "Mulighed 1",
-        "Mulighed 2",
-        "Mulighed 3",
-        "Mulighed 4"
+        "Dansk Industri (DI)",
+        "Dansk Erhverv",
+        "Statens Serum Institut",
+        "Danmarks Statistik"
       ],
       "correct": 0,
-      "explanation": "Forklaring tilpasses baseret på artikel indhold"
+      "explanation": "Dansk Industri (DI) har lavet analysen baseret på besvarelser fra 1124 danskere."
     },
     {
       "id": "ex_243",
       "type": "multiple_choice",
       "text_id": "article_003",
       "level": "B1",
-      "question": "Spørgsmål om 'Hver femte dansker køber de sidste julegaver i weekenden' (tilpasses senere)",
+      "question": "Hvor mange personer har deltaget i undersøgelsen?",
       "options": [
-        "Mulighed 1",
-        "Mulighed 2",
-        "Mulighed 3",
-        "Mulighed 4"
+        "1124 danskere",
+        "1000 danskere",
+        "2024 danskere",
+        "500 danskere"
       ],
       "correct": 0,
-      "explanation": "Forklaring tilpasses baseret på artikel indhold"
+      "explanation": "Analysen bygger på besvarelser fra 1124 danskere."
     },
     {
       "id": "ex_244",
       "type": "multiple_choice",
       "text_id": "article_003",
       "level": "B1",
-      "question": "Spørgsmål om 'Hver femte dansker køber de sidste julegaver i weekenden' (tilpasses senere)",
+      "question": "Hvor mange procent mangler at købe gaver lillejuleaftensdag?",
       "options": [
-        "Mulighed 1",
-        "Mulighed 2",
-        "Mulighed 3",
-        "Mulighed 4"
+        "Ni procent",
+        "Fem procent",
+        "Tyve procent",
+        "Femten procent"
       ],
       "correct": 0,
-      "explanation": "Forklaring tilpasses baseret på artikel indhold"
+      "explanation": "Ifølge artiklen mangler ni procent at købe en eller flere gaver den 23. december."
     },
     {
       "id": "ex_245",
       "type": "multiple_choice",
       "text_id": "article_003",
       "level": "B1",
-      "question": "Spørgsmål om 'Hver femte dansker køber de sidste julegaver i weekenden' (tilpasses senere)",
+      "question": "Hvad er den amerikansk-inspirerede tilbudsdag, der starter julehandlen?",
       "options": [
-        "Mulighed 1",
-        "Mulighed 2",
-        "Mulighed 3",
-        "Mulighed 4"
+        "Black friday",
+        "Cyber monday",
+        "Boxing day",
+        "Super saturday"
       ],
       "correct": 0,
-      "explanation": "Forklaring tilpasses baseret på artikel indhold"
+      "explanation": "Black friday er den amerikansk-inspirerede tilbudsdag, der for mange er startskuddet på julehandlen."
     },
     {
       "id": "ex_246",
       "type": "multiple_choice",
       "text_id": "article_003",
       "level": "B2",
-      "question": "Spørgsmål om 'Hver femte dansker køber de sidste julegaver i weekenden' (tilpasses senere)",
+      "question": "Hvor mange procent af black friday-køb var tiltænkt gaver til andre i 2025?",
       "options": [
-        "Mulighed 1",
-        "Mulighed 2",
-        "Mulighed 3",
-        "Mulighed 4"
+        "55 procent",
+        "45 procent",
+        "65 procent",
+        "75 procent"
       ],
       "correct": 0,
-      "explanation": "Forklaring tilpasses baseret på artikel indhold"
+      "explanation": "Ifølge analysen var 55 procent af alle køb til black friday tiltænkt gaver til andre."
     },
     {
       "id": "ex_247",
       "type": "multiple_choice",
       "text_id": "article_003",
       "level": "B2",
-      "question": "Spørgsmål om 'Hver femte dansker køber de sidste julegaver i weekenden' (tilpasses senere)",
+      "question": "Hvad er det gennemsnitlige beløb, danskerne forventer at bruge på julegaver?",
       "options": [
-        "Mulighed 1",
-        "Mulighed 2",
-        "Mulighed 3",
-        "Mulighed 4"
+        "3631 kroner",
+        "3500 kroner",
+        "4000 kroner",
+        "3000 kroner"
       ],
       "correct": 0,
-      "explanation": "Forklaring tilpasses baseret på artikel indhold"
+      "explanation": "Danskerne forventer at bruge omkring 3631 kroner i gennemsnit på julegaver."
     },
     {
       "id": "ex_248",
       "type": "multiple_choice",
       "text_id": "article_003",
       "level": "B2",
-      "question": "Spørgsmål om 'Hver femte dansker køber de sidste julegaver i weekenden' (tilpasses senere)",
+      "question": "Hvor meget forventes der at blive omsat i detailhandlen i november og december?",
       "options": [
-        "Mulighed 1",
-        "Mulighed 2",
-        "Mulighed 3",
-        "Mulighed 4"
+        "97 milliarder kroner",
+        "87 milliarder kroner",
+        "100 milliarder kroner",
+        "75 milliarder kroner"
       ],
       "correct": 0,
-      "explanation": "Forklaring tilpasses baseret på artikel indhold"
+      "explanation": "Dansk Erhverv forventer, at der vil blive omsat for 97 milliarder kroner i detailhandlen i november og december, hvilket er rekord."
     },
     {
       "id": "ex_249",
       "type": "multiple_choice",
       "text_id": "article_003",
       "level": "B2",
-      "question": "Spørgsmål om 'Hver femte dansker køber de sidste julegaver i weekenden' (tilpasses senere)",
+      "question": "Hvor mange danskere har overvejet at handle i fysiske butikker for at støtte lokalt erhvervsliv?",
       "options": [
-        "Mulighed 1",
-        "Mulighed 2",
-        "Mulighed 3",
-        "Mulighed 4"
+        "Knap en tredjedel",
+        "Halvdelen",
+        "To tredjedele",
+        "En fjerdedel"
       ],
       "correct": 0,
-      "explanation": "Forklaring tilpasses baseret på artikel indhold"
+      "explanation": "Knap en tredjedel af danskerne har ifølge DI's analyse haft det i overvejelserne at foretage deres julegaveindkøb i fysiske butikker for at støtte lokalt erhvervsliv."
     },
     {
       "id": "ex_250",
       "type": "multiple_choice",
       "text_id": "article_003",
       "level": "B2",
-      "question": "Spørgsmål om 'Hver femte dansker køber de sidste julegaver i weekenden' (tilpasses senere)",
+      "question": "Ifølge Jacob Kjeldsen, hvorfor bliver julegaveindkøb særligt udskudt i hovedstaden?",
       "options": [
-        "Mulighed 1",
-        "Mulighed 2",
-        "Mulighed 3",
-        "Mulighed 4"
+        "Fordi folk forventer søndagsåbent de fleste steder",
+        "Fordi der er flere butikker",
+        "Fordi folk er mere travle",
+        "Fordi der er bedre tilbud"
       ],
       "correct": 0,
-      "explanation": "Forklaring tilpasses baseret på artikel indhold"
+      "explanation": "Jacob Kjeldsen bemærker, at det nok også har noget at gøre med, at de har en forventning om søndagsåbent langt de fleste steder."
     },
     {
       "id": "ex_251",
       "type": "write_word",
       "text_id": "article_003",
       "level": "B1",
-      "question": "Udfyld: _______ (tilpasses baseret på artikel)",
-      "correct": "svar",
-      "hint": "Hint tilpasses"
+      "question": "Med fire dage til juleaften er der stadig en del, som ikke er nået i hus med alle _______.",
+      "correct": "julegaveindkøbene",
+      "hint": "Hvad køber folk til jul?"
     },
     {
       "id": "ex_252",
       "type": "write_word",
       "text_id": "article_003",
       "level": "B1",
-      "question": "Udfyld: _______ (tilpasses baseret på artikel)",
-      "correct": "svar",
-      "hint": "Hint tilpasses"
+      "question": "Det er særligt i _______, at julegaveindkøbene bliver udskudt til sidste øjeblik.",
+      "correct": "hovedstaden",
+      "hint": "Hvilket område i Danmark?"
     },
     {
       "id": "ex_253",
       "type": "write_word",
       "text_id": "article_003",
       "level": "B1",
-      "question": "Udfyld: _______ (tilpasses baseret på artikel)",
-      "correct": "svar",
-      "hint": "Hint tilpasses"
+      "question": "De seneste år er en større andel af julesalget faldet i _______, hvor black friday starter julehandlen.",
+      "correct": "november",
+      "hint": "Hvilken måned?"
     },
     {
       "id": "ex_254",
       "type": "write_word",
       "text_id": "article_003",
       "level": "B1",
-      "question": "Udfyld: _______ (tilpasses baseret på artikel)",
-      "correct": "svar",
-      "hint": "Hint tilpasses"
+      "question": "Analysen bygger på besvarelser fra 1124 _______.",
+      "correct": "danskere",
+      "hint": "Hvem har deltaget i undersøgelsen?"
     },
     {
       "id": "ex_255",
       "type": "write_word",
       "text_id": "article_003",
       "level": "B2",
-      "question": "Udfyld: _______ (tilpasses baseret på artikel)",
-      "correct": "svar",
-      "hint": "Hint tilpasses"
+      "question": "Black friday og julehandlen _______ sammen ifølge DI.",
+      "correct": "smelter",
+      "hint": "Hvilket verbum beskriver at de blandes?"
     },
     {
       "id": "ex_256",
       "type": "write_word",
       "text_id": "article_003",
       "level": "B2",
-      "question": "Udfyld: _______ (tilpasses baseret på artikel)",
-      "correct": "svar",
-      "hint": "Hint tilpasses"
+      "question": "Dansk Erhverv forventer, at der vil blive omsat for 97 milliarder kroner i _______ i november og december.",
+      "correct": "detailhandlen",
+      "hint": "Hvilken type handel?"
     },
     {
       "id": "ex_257",
       "type": "write_word",
       "text_id": "article_003",
       "level": "B2",
-      "question": "Udfyld: _______ (tilpasses baseret på artikel)",
-      "correct": "svar",
-      "hint": "Hint tilpasses"
+      "question": "Knap en tredjedel af danskerne har overvejet at foretage julegaveindkøb i fysiske butikker for at støtte lokalt _______.",
+      "correct": "erhvervsliv",
+      "hint": "Hvad vil de støtte lokalt?"
     },
     {
       "id": "ex_258",
       "type": "match_pairs",
       "text_id": "article_003",
       "level": "B2",
-      "question": "Match begreberne (tilpasses baseret på artikel)",
+      "question": "Match tallene med hvad de refererer til i artiklen",
       "pairs": [
         {
-          "left": "Begriff 1",
-          "right": "Bedeutung 1"
+          "left": "Hver femte dansker",
+          "right": "Køber julegaver i weekenden"
         },
         {
-          "left": "Begriff 2",
-          "right": "Bedeutung 2"
+          "left": "Ni procent",
+          "right": "Mangler gaver lillejuleaftensdag"
         },
         {
-          "left": "Begriff 3",
-          "right": "Betydning 3"
+          "left": "55 procent",
+          "right": "Black friday-køb til andre"
         },
         {
-          "left": "Begriff 4",
-          "right": "Betydning 4"
+          "left": "3631 kroner",
+          "right": "Gennemsnitligt gavebe løb"
         }
       ]
     },
@@ -3840,23 +3840,23 @@
       "type": "match_pairs",
       "text_id": "article_003",
       "level": "B2",
-      "question": "Match begreberne (tilpasses baseret på artikel)",
+      "question": "Match organisationerne med deres rolle i artiklen",
       "pairs": [
         {
-          "left": "Begriff 1",
-          "right": "Bedeutung 1"
+          "left": "Dansk Industri (DI)",
+          "right": "Lavede analysen om julehandlen"
         },
         {
-          "left": "Begriff 2",
-          "right": "Bedeutung 2"
+          "left": "Dansk Erhverv",
+          "right": "Lavede prognose over butikshandlen"
         },
         {
-          "left": "Begriff 3",
-          "right": "Betydning 3"
+          "left": "Jacob Kjeldsen",
+          "right": "Branchedirektør for handel i DI"
         },
         {
-          "left": "Begriff 4",
-          "right": "Betydning 4"
+          "left": "1124 danskere",
+          "right": "Deltog i undersøgelsen"
         }
       ]
     },
@@ -3865,23 +3865,23 @@
       "type": "match_pairs",
       "text_id": "article_003",
       "level": "B2",
-      "question": "Match begreberne (tilpasses baseret på artikel)",
+      "question": "Match begreberne med deres forklaring",
       "pairs": [
         {
-          "left": "Begriff 1",
-          "right": "Bedeutung 1"
+          "left": "Black friday",
+          "right": "Amerikansk tilbudsdag"
         },
         {
-          "left": "Begriff 2",
-          "right": "Bedeutung 2"
+          "left": "Lillejuleaftensdag",
+          "right": "23. december"
         },
         {
-          "left": "Begriff 3",
-          "right": "Betydning 3"
+          "left": "Søndagsåbent",
+          "right": "Butikker åbne om søndagen"
         },
         {
-          "left": "Begriff 4",
-          "right": "Betydning 4"
+          "left": "Lokalt erhvervsliv",
+          "right": "Butikker i lokalområdet"
         }
       ]
     },
@@ -3890,236 +3890,236 @@
       "type": "multiple_choice",
       "text_id": "article_004",
       "level": "B1",
-      "question": "Spørgsmål om 'Fiskefabrik i Esbjerg politianmeldes for tredje gang i år' (tilpasses senere)",
+      "question": "Hvor mange gange er Polar Salmon Hjerting Laks blevet politianmeldt i år?",
       "options": [
-        "Mulighed 1",
-        "Mulighed 2",
-        "Mulighed 3",
-        "Mulighed 4"
+        "Tre gange",
+        "To gange",
+        "Fire gange",
+        "Én gang"
       ],
       "correct": 0,
-      "explanation": "Forklaring tilpasses baseret på artikel indhold"
+      "explanation": "Ifølge artiklen politianmeldes fiskefabrikken for tredje gang i år."
     },
     {
       "id": "ex_262",
       "type": "multiple_choice",
       "text_id": "article_004",
       "level": "B1",
-      "question": "Spørgsmål om 'Fiskefabrik i Esbjerg politianmeldes for tredje gang i år' (tilpasses senere)",
+      "question": "Hvilken myndighed har politianmeldt virksomheden?",
       "options": [
-        "Mulighed 1",
-        "Mulighed 2",
-        "Mulighed 3",
-        "Mulighed 4"
+        "Fødevarestyrelsen",
+        "Politiet",
+        "Statens Serum Institut",
+        "Esbjerg Kommune"
       ],
       "correct": 0,
-      "explanation": "Forklaring tilpasses baseret på artikel indhold"
+      "explanation": "Fødevarestyrelsen har konstateret problemer og politianmeldt virksomheden."
     },
     {
       "id": "ex_263",
       "type": "multiple_choice",
       "text_id": "article_004",
       "level": "B1",
-      "question": "Spørgsmål om 'Fiskefabrik i Esbjerg politianmeldes for tredje gang i år' (tilpasses senere)",
+      "question": "Hvor ligger fiskefabrikken?",
       "options": [
-        "Mulighed 1",
-        "Mulighed 2",
-        "Mulighed 3",
-        "Mulighed 4"
+        "I Esbjerg",
+        "I København",
+        "I Aarhus",
+        "I Odense"
       ],
       "correct": 0,
-      "explanation": "Forklaring tilpasses baseret på artikel indhold"
+      "explanation": "Fiskefabrikken Polar Salmon Hjerting Laks ligger i Esbjerg."
     },
     {
       "id": "ex_264",
       "type": "multiple_choice",
       "text_id": "article_004",
       "level": "B1",
-      "question": "Spørgsmål om 'Fiskefabrik i Esbjerg politianmeldes for tredje gang i år' (tilpasses senere)",
+      "question": "Hvor stor en bøde har Fødevarestyrelsen givet virksomheden?",
       "options": [
-        "Mulighed 1",
-        "Mulighed 2",
-        "Mulighed 3",
-        "Mulighed 4"
+        "30.000 kroner",
+        "20.000 kroner",
+        "40.000 kroner",
+        "50.000 kroner"
       ],
       "correct": 0,
-      "explanation": "Forklaring tilpasses baseret på artikel indhold"
+      "explanation": "Fødevarestyrelsen har givet fiskefabrikken en bøde på 30.000 kroner."
     },
     {
       "id": "ex_265",
       "type": "multiple_choice",
       "text_id": "article_004",
       "level": "B1",
-      "question": "Spørgsmål om 'Fiskefabrik i Esbjerg politianmeldes for tredje gang i år' (tilpasses senere)",
+      "question": "Hvad tilføjer virksomheden til luksusprodukter uden at deklarere det?",
       "options": [
-        "Mulighed 1",
-        "Mulighed 2",
-        "Mulighed 3",
-        "Mulighed 4"
+        "Saltlage og vand",
+        "Sukker og salt",
+        "Konserveringsmidler",
+        "Farvestoffer"
       ],
       "correct": 0,
-      "explanation": "Forklaring tilpasses baseret på artikel indhold"
+      "explanation": "Virksomheden tilføjer saltlage og vand til luksusprodukter uden at deklarere det."
     },
     {
       "id": "ex_266",
       "type": "multiple_choice",
       "text_id": "article_004",
       "level": "B2",
-      "question": "Spørgsmål om 'Fiskefabrik i Esbjerg politianmeldes for tredje gang i år' (tilpasses senere)",
+      "question": "Hvor mange procent saltlage tilføjes via stiksaltning?",
       "options": [
-        "Mulighed 1",
-        "Mulighed 2",
-        "Mulighed 3",
-        "Mulighed 4"
+        "7,5 procent",
+        "5 procent",
+        "10 procent",
+        "3 procent"
       ],
       "correct": 0,
-      "explanation": "Forklaring tilpasses baseret på artikel indhold"
+      "explanation": "Der tilføjes 7,5 procent via såkaldt stiksaltning."
     },
     {
       "id": "ex_267",
       "type": "multiple_choice",
       "text_id": "article_004",
       "level": "B2",
-      "question": "Spørgsmål om 'Fiskefabrik i Esbjerg politianmeldes for tredje gang i år' (tilpasses senere)",
+      "question": "Hvor mange analyser viste positive resultater for listeria i perioden 2023-2024?",
       "options": [
-        "Mulighed 1",
-        "Mulighed 2",
-        "Mulighed 3",
-        "Mulighed 4"
+        "Ni analyser",
+        "Syv analyser",
+        "Ti analyser",
+        "Fem analyser"
       ],
       "correct": 0,
-      "explanation": "Forklaring tilpasses baseret på artikel indhold"
+      "explanation": "Ni analyser for perioden 2023-2024 viste positive resultater for listeria."
     },
     {
       "id": "ex_268",
       "type": "multiple_choice",
       "text_id": "article_004",
       "level": "B2",
-      "question": "Spørgsmål om 'Fiskefabrik i Esbjerg politianmeldes for tredje gang i år' (tilpasses senere)",
+      "question": "Hvor mange sygdomstilfælde med invasiv listeria kunne knyttes til virksomheden?",
       "options": [
-        "Mulighed 1",
-        "Mulighed 2",
-        "Mulighed 3",
-        "Mulighed 4"
+        "27 sygdomstilfælde",
+        "20 sygdomstilfælde",
+        "30 sygdomstilfælde",
+        "15 sygdomstilfælde"
       ],
       "correct": 0,
-      "explanation": "Forklaring tilpasses baseret på artikel indhold"
+      "explanation": "SSI kunne knytte laks fra virksomheden til 27 sygdomstilfælde med invasiv listeria."
     },
     {
       "id": "ex_269",
       "type": "multiple_choice",
       "text_id": "article_004",
       "level": "B2",
-      "question": "Spørgsmål om 'Fiskefabrik i Esbjerg politianmeldes for tredje gang i år' (tilpasses senere)",
+      "question": "Hvem er direktør i Polar Salmon Hjerting Laks?",
       "options": [
-        "Mulighed 1",
-        "Mulighed 2",
-        "Mulighed 3",
-        "Mulighed 4"
+        "Jesper Kelly Innes",
+        "Jacob Kjeldsen",
+        "Thomas Rasmussen",
+        "Peter Hansen"
       ],
       "correct": 0,
-      "explanation": "Forklaring tilpasses baseret på artikel indhold"
+      "explanation": "Jesper Kelly Innes er direktør i Polar Salmon Hjerting Laks."
     },
     {
       "id": "ex_270",
       "type": "multiple_choice",
       "text_id": "article_004",
       "level": "B2",
-      "question": "Spørgsmål om 'Fiskefabrik i Esbjerg politianmeldes for tredje gang i år' (tilpasses senere)",
+      "question": "Hvor mange af de smittede personer døde inden for 30 dage?",
       "options": [
-        "Mulighed 1",
-        "Mulighed 2",
-        "Mulighed 3",
-        "Mulighed 4"
+        "Fire personer",
+        "To personer",
+        "Seks personer",
+        "Tre personer"
       ],
       "correct": 0,
-      "explanation": "Forklaring tilpasses baseret på artikel indhold"
+      "explanation": "Fire af de smittede personer var døde inden for 30 dage, efter at de blev diagnosticeret med listeria."
     },
     {
       "id": "ex_271",
       "type": "write_word",
       "text_id": "article_004",
       "level": "B1",
-      "question": "Udfyld: _______ (tilpasses baseret på artikel)",
-      "correct": "svar",
-      "hint": "Hint tilpasses"
+      "question": "Fødevarestyrelsen har konstateret manglende _______ og politianmeldt virksomheden.",
+      "correct": "varedeklaration",
+      "hint": "Hvad mangler på produkterne?"
     },
     {
       "id": "ex_272",
       "type": "write_word",
       "text_id": "article_004",
       "level": "B1",
-      "question": "Udfyld: _______ (tilpasses baseret på artikel)",
-      "correct": "svar",
-      "hint": "Hint tilpasses"
+      "question": "Polar Salmon skriver, at de tilføjer saltlage for at undgå et for _______ produkt.",
+      "correct": "tørt",
+      "hint": "Hvilken egenskab vil de undgå?"
     },
     {
       "id": "ex_273",
       "type": "write_word",
       "text_id": "article_004",
       "level": "B1",
-      "question": "Udfyld: _______ (tilpasses baseret på artikel)",
-      "correct": "svar",
-      "hint": "Hint tilpasses"
+      "question": "_______ er en sygdom, der især kan være alvorlig for gravide og ældre.",
+      "correct": "Listeria",
+      "hint": "Hvilken bakterie er der tale om?"
     },
     {
       "id": "ex_274",
       "type": "write_word",
       "text_id": "article_004",
       "level": "B1",
-      "question": "Udfyld: _______ (tilpasses baseret på artikel)",
-      "correct": "svar",
-      "hint": "Hint tilpasses"
+      "question": "Samtlige af de smittede havde været _______.",
+      "correct": "indlagt",
+      "hint": "Hvor var de på hospitalet?"
     },
     {
       "id": "ex_275",
       "type": "write_word",
       "text_id": "article_004",
       "level": "B2",
-      "question": "Udfyld: _______ (tilpasses baseret på artikel)",
-      "correct": "svar",
-      "hint": "Hint tilpasses"
+      "question": "Virksomheden har _______ at agere, konkluderede styrelsen.",
+      "correct": "undladt",
+      "hint": "Hvad gjorde de ikke?"
     },
     {
       "id": "ex_276",
       "type": "write_word",
       "text_id": "article_004",
       "level": "B2",
-      "question": "Udfyld: _______ (tilpasses baseret på artikel)",
-      "correct": "svar",
-      "hint": "Hint tilpasses"
+      "question": "Det tilsatte vand _______ under tørring og røgning, siger direktøren.",
+      "correct": "fordamper",
+      "hint": "Hvad sker der med vandet?"
     },
     {
       "id": "ex_277",
       "type": "write_word",
       "text_id": "article_004",
       "level": "B2",
-      "question": "Udfyld: _______ (tilpasses baseret på artikel)",
-      "correct": "svar",
-      "hint": "Hint tilpasses"
+      "question": "Virksomheden blev politianmeldt for at have solgt _______ laks.",
+      "correct": "listeriainficeret",
+      "hint": "Hvad var der galt med laksen?"
     },
     {
       "id": "ex_278",
       "type": "match_pairs",
       "text_id": "article_004",
       "level": "B2",
-      "question": "Match begreberne (tilpasses baseret på artikel)",
+      "question": "Match problemerne med deres konsekvenser",
       "pairs": [
         {
-          "left": "Begriff 1",
-          "right": "Bedeutung 1"
+          "left": "Manglende varedeklaration",
+          "right": "Politianmeldelse"
         },
         {
-          "left": "Begriff 2",
-          "right": "Bedeutung 2"
+          "left": "Tilføjet saltlage",
+          "right": "Misvisende fiskeandel"
         },
         {
-          "left": "Begriff 3",
-          "right": "Betydning 3"
+          "left": "Listeriainficeret laks",
+          "right": "27 sygdomstilfælde"
         },
         {
-          "left": "Begriff 4",
-          "right": "Betydning 4"
+          "left": "Undladt at informere",
+          "right": "30.000 kroner i bøde"
         }
       ]
     },
@@ -4128,23 +4128,23 @@
       "type": "match_pairs",
       "text_id": "article_004",
       "level": "B2",
-      "question": "Match begreberne (tilpasses baseret på artikel)",
+      "question": "Match organisationerne med deres rolle",
       "pairs": [
         {
-          "left": "Begriff 1",
-          "right": "Bedeutung 1"
+          "left": "Fødevarestyrelsen",
+          "right": "Kontrolrapport og bøde"
         },
         {
-          "left": "Begriff 2",
-          "right": "Bedeutung 2"
+          "left": "Statens Serum Institut (SSI)",
+          "right": "Sporede sygdomstilfælde"
         },
         {
-          "left": "Begriff 3",
-          "right": "Betydning 3"
+          "left": "TV Syd",
+          "right": "Skrev om sagen"
         },
         {
-          "left": "Begriff 4",
-          "right": "Betydning 4"
+          "left": "FødevareWatch",
+          "right": "Fik skriftligt svar fra direktør"
         }
       ]
     },
@@ -4153,23 +4153,23 @@
       "type": "match_pairs",
       "text_id": "article_004",
       "level": "B2",
-      "question": "Match begreberne (tilpasses baseret på artikel)",
+      "question": "Match fakta om listeria",
       "pairs": [
         {
-          "left": "Begriff 1",
-          "right": "Bedeutung 1"
+          "left": "Listeria",
+          "right": "Kan give febersymptomer"
         },
         {
-          "left": "Begriff 2",
-          "right": "Bedeutung 2"
+          "left": "Alvorlig for",
+          "right": "Gravide og ældre"
         },
         {
-          "left": "Begriff 3",
-          "right": "Betydning 3"
+          "left": "Findes i",
+          "right": "Kød og fiskeprodukter"
         },
         {
-          "left": "Begriff 4",
-          "right": "Betydning 4"
+          "left": "Periode 2018-2024",
+          "right": "Alle smittede var indlagt"
         }
       ]
     },
@@ -4178,236 +4178,236 @@
       "type": "multiple_choice",
       "text_id": "article_005",
       "level": "B1",
-      "question": "Spørgsmål om 'Kong Frederik styrer Danmarks første batteritog i Vestjylland' (tilpasses senere)",
+      "question": "Hvem kørte Danmarks første batteritog over målstregen?",
       "options": [
-        "Mulighed 1",
-        "Mulighed 2",
-        "Mulighed 3",
-        "Mulighed 4"
+        "Kong Frederik",
+        "Dronning Mary",
+        "Transportministeren",
+        "Borgmesteren"
       ],
       "correct": 0,
-      "explanation": "Forklaring tilpasses baseret på artikel indhold"
+      "explanation": "Kong Frederik kørte toget over målstregen fra førerrummet."
     },
     {
       "id": "ex_282",
       "type": "multiple_choice",
       "text_id": "article_005",
       "level": "B1",
-      "question": "Spørgsmål om 'Kong Frederik styrer Danmarks første batteritog i Vestjylland' (tilpasses senere)",
+      "question": "Hvor blev toget indviet?",
       "options": [
-        "Mulighed 1",
-        "Mulighed 2",
-        "Mulighed 3",
-        "Mulighed 4"
+        "I Lemvig",
+        "I Holstebro",
+        "I Skjern",
+        "I København"
       ],
       "correct": 0,
-      "explanation": "Forklaring tilpasses baseret på artikel indhold"
+      "explanation": "Toget blev indviet i Lemvig, hvor kongen kørte over en rød snor."
     },
     {
       "id": "ex_283",
       "type": "multiple_choice",
       "text_id": "article_005",
       "level": "B1",
-      "question": "Spørgsmål om 'Kong Frederik styrer Danmarks første batteritog i Vestjylland' (tilpasses senere)",
+      "question": "Hvor mange dieseltog bliver pensioneret?",
       "options": [
-        "Mulighed 1",
-        "Mulighed 2",
-        "Mulighed 3",
-        "Mulighed 4"
+        "Otte dieseltog",
+        "Syv dieseltog",
+        "Ti dieseltog",
+        "Fem dieseltog"
       ],
       "correct": 0,
-      "explanation": "Forklaring tilpasses baseret på artikel indhold"
+      "explanation": "Midtjyske Jernbaner pensionerer otte dieseltog."
     },
     {
       "id": "ex_284",
       "type": "multiple_choice",
       "text_id": "article_005",
       "level": "B1",
-      "question": "Spørgsmål om 'Kong Frederik styrer Danmarks første batteritog i Vestjylland' (tilpasses senere)",
+      "question": "Hvor mange nye batteritog får Midtjyske Jernbaner?",
       "options": [
-        "Mulighed 1",
-        "Mulighed 2",
-        "Mulighed 3",
-        "Mulighed 4"
+        "Syv batteritog",
+        "Otte batteritog",
+        "Seks batteritog",
+        "Ti batteritog"
       ],
       "correct": 0,
-      "explanation": "Forklaring tilpasses baseret på artikel indhold"
+      "explanation": "De får syv nye batteritog til at erstatte dieseltogene."
     },
     {
       "id": "ex_285",
       "type": "multiple_choice",
       "text_id": "article_005",
       "level": "B1",
-      "question": "Spørgsmål om 'Kong Frederik styrer Danmarks første batteritog i Vestjylland' (tilpasses senere)",
+      "question": "Hvem er transportminister?",
       "options": [
-        "Mulighed 1",
-        "Mulighed 2",
-        "Mulighed 3",
-        "Mulighed 4"
+        "Thomas Danielsen (V)",
+        "Jacob Kjeldsen",
+        "Jesper Kelly Innes",
+        "Frederik Hansen"
       ],
       "correct": 0,
-      "explanation": "Forklaring tilpasses baseret på artikel indhold"
+      "explanation": "Thomas Danielsen (V) er transportminister og var til stede ved indvielsen."
     },
     {
       "id": "ex_286",
       "type": "multiple_choice",
       "text_id": "article_005",
       "level": "B2",
-      "question": "Spørgsmål om 'Kong Frederik styrer Danmarks første batteritog i Vestjylland' (tilpasses senere)",
+      "question": "Hvad hedder togtypen?",
       "options": [
-        "Mulighed 1",
-        "Mulighed 2",
-        "Mulighed 3",
-        "Mulighed 4"
+        "Siemens Mireo Plus B",
+        "Siemens Velaro",
+        "Bombardier Talent",
+        "Alstom Coradia"
       ],
       "correct": 0,
-      "explanation": "Forklaring tilpasses baseret på artikel indhold"
+      "explanation": "De syv batteritog er af togtypen Siemens Mireo Plus B."
     },
     {
       "id": "ex_287",
       "type": "multiple_choice",
       "text_id": "article_005",
       "level": "B2",
-      "question": "Spørgsmål om 'Kong Frederik styrer Danmarks første batteritog i Vestjylland' (tilpasses senere)",
+      "question": "Hvem har finansieret tre batteritog og ladeanlægget i Lemvig?",
       "options": [
-        "Mulighed 1",
-        "Mulighed 2",
-        "Mulighed 3",
-        "Mulighed 4"
+        "Region Midtjylland",
+        "Staten",
+        "Lemvig Kommune",
+        "EU"
       ],
       "correct": 0,
-      "explanation": "Forklaring tilpasses baseret på artikel indhold"
+      "explanation": "Region Midtjylland har finansieret tre af de nye batteritog og ladeanlægget i Lemvig."
     },
     {
       "id": "ex_288",
       "type": "multiple_choice",
       "text_id": "article_005",
       "level": "B2",
-      "question": "Spørgsmål om 'Kong Frederik styrer Danmarks første batteritog i Vestjylland' (tilpasses senere)",
+      "question": "Hvornår blev Midtjyske Jernbaner grundlagt?",
       "options": [
-        "Mulighed 1",
-        "Mulighed 2",
-        "Mulighed 3",
-        "Mulighed 4"
+        "I 1879",
+        "I 1889",
+        "I 1869",
+        "I 1899"
       ],
       "correct": 0,
-      "explanation": "Forklaring tilpasses baseret på artikel indhold"
+      "explanation": "Midtjyske Jernbaner blev grundlagt i 1879."
     },
     {
       "id": "ex_289",
       "type": "multiple_choice",
       "text_id": "article_005",
       "level": "B2",
-      "question": "Spørgsmål om 'Kong Frederik styrer Danmarks første batteritog i Vestjylland' (tilpasses senere)",
+      "question": "Hvad hedder jernbanevirksomheden i folkemunde?",
       "options": [
-        "Mulighed 1",
-        "Mulighed 2",
-        "Mulighed 3",
-        "Mulighed 4"
+        "VLTJ",
+        "MJ",
+        "DSB",
+        "Arriva"
       ],
       "correct": 0,
-      "explanation": "Forklaring tilpasses baseret på artikel indhold"
+      "explanation": "Tidligere hed jernbanevirksomheden VLTJ (Vemb-Lemvig-Thyborøn Jernbane) og kaldes det stadig i folkemunde."
     },
     {
       "id": "ex_290",
       "type": "multiple_choice",
       "text_id": "article_005",
       "level": "B2",
-      "question": "Spørgsmål om 'Kong Frederik styrer Danmarks første batteritog i Vestjylland' (tilpasses senere)",
+      "question": "Hvilken rolle har Midtjyske Jernbaner fået i projektet?",
       "options": [
-        "Mulighed 1",
-        "Mulighed 2",
-        "Mulighed 3",
-        "Mulighed 4"
+        "Eksperimentarium for batteritogdrift",
+        "Hovedleverandør af tog",
+        "Konsulent for andre togselskaber",
+        "Testcenter for nye teknologier"
       ],
       "correct": 0,
-      "explanation": "Forklaring tilpasses baseret på artikel indhold"
+      "explanation": "Projektet har givet Midtjyske Jernbaner rollen som 'eksperimentarium' for batteritogdrift på regionale strækninger i Danmark."
     },
     {
       "id": "ex_291",
       "type": "write_word",
       "text_id": "article_005",
       "level": "B1",
-      "question": "Udfyld: _______ (tilpasses baseret på artikel)",
-      "correct": "svar",
-      "hint": "Hint tilpasses"
+      "question": "Toget kørte over en rød _______ for at markere den officielle åbning.",
+      "correct": "snor",
+      "hint": "Hvad klippede de over?"
     },
     {
       "id": "ex_292",
       "type": "write_word",
       "text_id": "article_005",
       "level": "B1",
-      "question": "Udfyld: _______ (tilpasses baseret på artikel)",
-      "correct": "svar",
-      "hint": "Hint tilpasses"
+      "question": "Kongen kaldte det et transportmiddel med grønne _______.",
+      "correct": "fortegn",
+      "hint": "Hvad for slags transportmiddel?"
     },
     {
       "id": "ex_293",
       "type": "write_word",
       "text_id": "article_005",
       "level": "B1",
-      "question": "Udfyld: _______ (tilpasses baseret på artikel)",
-      "correct": "svar",
-      "hint": "Hint tilpasses"
+      "question": "Kongen ønskede ikke at _______ hvordan han klarede opgaven.",
+      "correct": "bedømme",
+      "hint": "Hvad ville han ikke gøre?"
     },
     {
       "id": "ex_294",
       "type": "write_word",
       "text_id": "article_005",
       "level": "B1",
-      "question": "Udfyld: _______ (tilpasses baseret på artikel)",
-      "correct": "svar",
-      "hint": "Hint tilpasses"
+      "question": "Indvielsesfesten begyndte fredag formiddag på Holstebro _______.",
+      "correct": "Station",
+      "hint": "Hvor begyndte festen?"
     },
     {
       "id": "ex_295",
       "type": "write_word",
       "text_id": "article_005",
       "level": "B2",
-      "question": "Udfyld: _______ (tilpasses baseret på artikel)",
-      "correct": "svar",
-      "hint": "Hint tilpasses"
+      "question": "Projektet er en del af statens mål om at gøre den kollektive trafik _______.",
+      "correct": "CO2-neutral",
+      "hint": "Hvad er målet for miljøet?"
     },
     {
       "id": "ex_296",
       "type": "write_word",
       "text_id": "article_005",
       "level": "B2",
-      "question": "Udfyld: _______ (tilpasses baseret på artikel)",
-      "correct": "svar",
-      "hint": "Hint tilpasses"
+      "question": "Midtjyske Jernbaner har _______ i Lemvig.",
+      "correct": "hovedsæde",
+      "hint": "Hvor er deres kontor?"
     },
     {
       "id": "ex_297",
       "type": "write_word",
       "text_id": "article_005",
       "level": "B2",
-      "question": "Udfyld: _______ (tilpasses baseret på artikel)",
-      "correct": "svar",
-      "hint": "Hint tilpasses"
+      "question": "De resterende fire batteritog er _______ af staten.",
+      "correct": "støttet",
+      "hint": "Hvad har staten gjort?"
     },
     {
       "id": "ex_298",
       "type": "match_pairs",
       "text_id": "article_005",
       "level": "B2",
-      "question": "Match begreberne (tilpasses baseret på artikel)",
+      "question": "Match antal med hvad de beskriver",
       "pairs": [
         {
-          "left": "Begriff 1",
-          "right": "Bedeutung 1"
+          "left": "Otte",
+          "right": "Dieseltog der pensioneres"
         },
         {
-          "left": "Begriff 2",
-          "right": "Bedeutung 2"
+          "left": "Syv",
+          "right": "Nye batteritog"
         },
         {
-          "left": "Begriff 3",
-          "right": "Betydning 3"
+          "left": "Tre",
+          "right": "Finansieret af regionen"
         },
         {
-          "left": "Begriff 4",
-          "right": "Betydning 4"
+          "left": "Fire",
+          "right": "Støttet af staten"
         }
       ]
     },
@@ -4416,23 +4416,23 @@
       "type": "match_pairs",
       "text_id": "article_005",
       "level": "B2",
-      "question": "Match begreberne (tilpasses baseret på artikel)",
+      "question": "Match stederne med deres rolle",
       "pairs": [
         {
-          "left": "Begriff 1",
-          "right": "Bedeutung 1"
+          "left": "Lemvig",
+          "right": "Indvielsessted og hovedsæde"
         },
         {
-          "left": "Begriff 2",
-          "right": "Bedeutung 2"
+          "left": "Holstebro",
+          "right": "Start på togturen"
         },
         {
-          "left": "Begriff 3",
-          "right": "Betydning 3"
+          "left": "Skjern",
+          "right": "Del af togstrækningen"
         },
         {
-          "left": "Begriff 4",
-          "right": "Betydning 4"
+          "left": "Thyborøn",
+          "right": "Endepunkt på strækning"
         }
       ]
     },
@@ -4441,23 +4441,23 @@
       "type": "match_pairs",
       "text_id": "article_005",
       "level": "B2",
-      "question": "Match begreberne (tilpasses baseret på artikel)",
+      "question": "Match fakta om projektet",
       "pairs": [
         {
-          "left": "Begriff 1",
-          "right": "Bedeutung 1"
+          "left": "Siemens Mireo Plus B",
+          "right": "Togtype"
         },
         {
-          "left": "Begriff 2",
-          "right": "Bedeutung 2"
+          "left": "1879",
+          "right": "Grundlæggelsesår"
         },
         {
-          "left": "Begriff 3",
-          "right": "Betydning 3"
+          "left": "VLTJ",
+          "right": "Gammelt navn"
         },
         {
-          "left": "Begriff 4",
-          "right": "Betydning 4"
+          "left": "Eksperimentarium",
+          "right": "Rolle i batteritogdrift"
         }
       ]
     },
@@ -4466,236 +4466,236 @@
       "type": "multiple_choice",
       "text_id": "article_006",
       "level": "B1",
-      "question": "Spørgsmål om 'DF smider folkevalgt politiker ud af partiet for svindelsag' (tilpasses senere)",
+      "question": "Hvilket parti har smidt Thomas Rasmussen ud?",
       "options": [
-        "Mulighed 1",
-        "Mulighed 2",
-        "Mulighed 3",
-        "Mulighed 4"
+        "Dansk Folkeparti",
+        "Socialdemokratiet",
+        "Venstre",
+        "Konservative"
       ],
       "correct": 0,
-      "explanation": "Forklaring tilpasses baseret på artikel indhold"
+      "explanation": "Thomas Rasmussen er blevet smidt ud af Dansk Folkeparti."
     },
     {
       "id": "ex_302",
       "type": "multiple_choice",
       "text_id": "article_006",
       "level": "B1",
-      "question": "Spørgsmål om 'DF smider folkevalgt politiker ud af partiet for svindelsag' (tilpasses senere)",
+      "question": "I hvilken kommune blev Thomas Rasmussen valgt ind?",
       "options": [
-        "Mulighed 1",
-        "Mulighed 2",
-        "Mulighed 3",
-        "Mulighed 4"
+        "Norddjurs Kommune",
+        "Aarhus Kommune",
+        "København Kommune",
+        "Esbjerg Kommune"
       ],
       "correct": 0,
-      "explanation": "Forklaring tilpasses baseret på artikel indhold"
+      "explanation": "Han blev valgt ind i kommunalbestyrelsen i Norddjurs Kommune."
     },
     {
       "id": "ex_303",
       "type": "multiple_choice",
       "text_id": "article_006",
       "level": "B1",
-      "question": "Spørgsmål om 'DF smider folkevalgt politiker ud af partiet for svindelsag' (tilpasses senere)",
+      "question": "Hvad blev Thomas Rasmussen dømt for?",
       "options": [
-        "Mulighed 1",
-        "Mulighed 2",
-        "Mulighed 3",
-        "Mulighed 4"
+        "Databedrageri",
+        "Tyveri",
+        "Dokumentfalsk",
+        "Hærværk"
       ],
       "correct": 0,
-      "explanation": "Forklaring tilpasses baseret på artikel indhold"
+      "explanation": "Han blev dømt skyldig i databedrageri."
     },
     {
       "id": "ex_304",
       "type": "multiple_choice",
       "text_id": "article_006",
       "level": "B1",
-      "question": "Spørgsmål om 'DF smider folkevalgt politiker ud af partiet for svindelsag' (tilpasses senere)",
+      "question": "Hvor lang en fængselsdom fik Thomas Rasmussen?",
       "options": [
-        "Mulighed 1",
-        "Mulighed 2",
-        "Mulighed 3",
-        "Mulighed 4"
+        "Seks måneders fængsel",
+        "Fire måneders fængsel",
+        "Et års fængsel",
+        "To års fængsel"
       ],
       "correct": 0,
-      "explanation": "Forklaring tilpasses baseret på artikel indhold"
+      "explanation": "Han fik i byretten en dom på seks måneders fængsel."
     },
     {
       "id": "ex_305",
       "type": "multiple_choice",
       "text_id": "article_006",
       "level": "B1",
-      "question": "Spørgsmål om 'DF smider folkevalgt politiker ud af partiet for svindelsag' (tilpasses senere)",
+      "question": "Hvor mange penge skulle han betale tilbage til ofret?",
       "options": [
-        "Mulighed 1",
-        "Mulighed 2",
-        "Mulighed 3",
-        "Mulighed 4"
+        "Mindst 104.000 kroner",
+        "100.000 kroner",
+        "150.000 kroner",
+        "75.000 kroner"
       ],
       "correct": 0,
-      "explanation": "Forklaring tilpasses baseret på artikel indhold"
+      "explanation": "Han fik krav om at betale mindst 104.000 kroner til ofret."
     },
     {
       "id": "ex_306",
       "type": "multiple_choice",
       "text_id": "article_006",
       "level": "B2",
-      "question": "Spørgsmål om 'DF smider folkevalgt politiker ud af partiet for svindelsag' (tilpasses senere)",
+      "question": "Hvem er DF's partisekretær?",
       "options": [
-        "Mulighed 1",
-        "Mulighed 2",
-        "Mulighed 3",
-        "Mulighed 4"
+        "Erik Bjørn Møller",
+        "Thomas Rasmussen",
+        "Jacob Kjeldsen",
+        "Peter Hansen"
       ],
       "correct": 0,
-      "explanation": "Forklaring tilpasses baseret på artikel indhold"
+      "explanation": "Erik Bjørn Møller er DF's partisekretær."
     },
     {
       "id": "ex_307",
       "type": "multiple_choice",
       "text_id": "article_006",
       "level": "B2",
-      "question": "Spørgsmål om 'DF smider folkevalgt politiker ud af partiet for svindelsag' (tilpasses senere)",
+      "question": "Hvilken type handikap havde ofret?",
       "options": [
-        "Mulighed 1",
-        "Mulighed 2",
-        "Mulighed 3",
-        "Mulighed 4"
+        "Kognitivt handikap",
+        "Fysisk handikap",
+        "Synshandikap",
+        "Hørehandikap"
       ],
       "correct": 0,
-      "explanation": "Forklaring tilpasses baseret på artikel indhold"
+      "explanation": "Ofret havde et kognitivt handikap."
     },
     {
       "id": "ex_308",
       "type": "multiple_choice",
       "text_id": "article_006",
       "level": "B2",
-      "question": "Spørgsmål om 'DF smider folkevalgt politiker ud af partiet for svindelsag' (tilpasses senere)",
+      "question": "Bliver Thomas Rasmussen siddende i kommunalbestyrelsen?",
       "options": [
-        "Mulighed 1",
-        "Mulighed 2",
-        "Mulighed 3",
-        "Mulighed 4"
+        "Ja, han bliver siddende",
+        "Nej, han træder tilbage",
+        "Det er ikke besluttet endnu",
+        "Han suspenderes midlertidigt"
       ],
       "correct": 0,
-      "explanation": "Forklaring tilpasses baseret på artikel indhold"
+      "explanation": "Politikeren bekræfter, at han er færdig i DF, men han bliver siddende i kommunalbestyrelsen."
     },
     {
       "id": "ex_309",
       "type": "multiple_choice",
       "text_id": "article_006",
       "level": "B2",
-      "question": "Spørgsmål om 'DF smider folkevalgt politiker ud af partiet for svindelsag' (tilpasses senere)",
+      "question": "Hvor mange mandater fik DF ved valget?",
       "options": [
-        "Mulighed 1",
-        "Mulighed 2",
-        "Mulighed 3",
-        "Mulighed 4"
+        "To mandater",
+        "Ét mandat",
+        "Tre mandater",
+        "Fire mandater"
       ],
       "correct": 0,
-      "explanation": "Forklaring tilpasses baseret på artikel indhold"
+      "explanation": "DF fik ved valget to mandater, men er nu nede på ét mandat."
     },
     {
       "id": "ex_310",
       "type": "multiple_choice",
       "text_id": "article_006",
       "level": "B2",
-      "question": "Spørgsmål om 'DF smider folkevalgt politiker ud af partiet for svindelsag' (tilpasses senere)",
+      "question": "Hvornår begynder den nye kommunalbestyrelse sit arbejde?",
       "options": [
-        "Mulighed 1",
-        "Mulighed 2",
-        "Mulighed 3",
-        "Mulighed 4"
+        "1. januar",
+        "1. december",
+        "1. februar",
+        "1. marts"
       ],
       "correct": 0,
-      "explanation": "Forklaring tilpasses baseret på artikel indhold"
+      "explanation": "Den nye kommunalbestyrelse begynder sit arbejde 1. januar."
     },
     {
       "id": "ex_311",
       "type": "write_word",
       "text_id": "article_006",
       "level": "B1",
-      "question": "Udfyld: _______ (tilpasses baseret på artikel)",
-      "correct": "svar",
-      "hint": "Hint tilpasses"
+      "question": "Thomas Rasmussen har svindlet en mand for næsten 100.000 _______.",
+      "correct": "kroner",
+      "hint": "Hvilken valuta?"
     },
     {
       "id": "ex_312",
       "type": "write_word",
       "text_id": "article_006",
       "level": "B1",
-      "question": "Udfyld: _______ (tilpasses baseret på artikel)",
-      "correct": "svar",
-      "hint": "Hint tilpasses"
+      "question": "Hans handlinger repræsenterer ikke de _______ som DF står for.",
+      "correct": "værdier",
+      "hint": "Hvad står partiet for?"
     },
     {
       "id": "ex_313",
       "type": "write_word",
       "text_id": "article_006",
       "level": "B1",
-      "question": "Udfyld: _______ (tilpasses baseret på artikel)",
-      "correct": "svar",
-      "hint": "Hint tilpasses"
+      "question": "Partiet var ikke klar over dommen, før TV 2 Østjylland _______ sig til DF.",
+      "correct": "henvendte",
+      "hint": "Hvilket verbum bruges om at kontakte nogen?"
     },
     {
       "id": "ex_314",
       "type": "write_word",
       "text_id": "article_006",
       "level": "B1",
-      "question": "Udfyld: _______ (tilpasses baseret på artikel)",
-      "correct": "svar",
-      "hint": "Hint tilpasses"
+      "question": "Ofret påstår, at han aldrig har fået _______ tilbage.",
+      "correct": "pengene",
+      "hint": "Hvad har han ikke fået?"
     },
     {
       "id": "ex_315",
       "type": "write_word",
       "text_id": "article_006",
       "level": "B2",
-      "question": "Udfyld: _______ (tilpasses baseret på artikel)",
-      "correct": "svar",
-      "hint": "Hint tilpasses"
+      "question": "Man er valgbar igen tre år efter at straffen er _______.",
+      "correct": "udstået",
+      "hint": "Hvad skal der ske med straffen?"
     },
     {
       "id": "ex_316",
       "type": "write_word",
       "text_id": "article_006",
       "level": "B2",
-      "question": "Udfyld: _______ (tilpasses baseret på artikel)",
-      "correct": "svar",
-      "hint": "Hint tilpasses"
+      "question": "Den adfærd han hver dag _______ harmonerer ikke med DF's værdier.",
+      "correct": "udviser",
+      "hint": "Hvilket verbum om at vise noget?"
     },
     {
       "id": "ex_317",
       "type": "write_word",
       "text_id": "article_006",
       "level": "B2",
-      "question": "Udfyld: _______ (tilpasses baseret på artikel)",
-      "correct": "svar",
-      "hint": "Hint tilpasses"
+      "question": "TV 2 Østjylland kunne _______, at den nyvalgte politiker er dømt.",
+      "correct": "afsløre",
+      "hint": "Hvad gjorde mediet?"
     },
     {
       "id": "ex_318",
       "type": "match_pairs",
       "text_id": "article_006",
       "level": "B2",
-      "question": "Match begreberne (tilpasses baseret på artikel)",
+      "question": "Match fakta om sagen",
       "pairs": [
         {
-          "left": "Begriff 1",
-          "right": "Bedeutung 1"
+          "left": "Thomas Rasmussen",
+          "right": "Smidt ud af DF"
         },
         {
-          "left": "Begriff 2",
-          "right": "Bedeutung 2"
+          "left": "Databedrageri",
+          "right": "Domfældt for dette"
         },
         {
-          "left": "Begriff 3",
-          "right": "Betydning 3"
+          "left": "104.000 kroner",
+          "right": "Skal betale til offer"
         },
         {
-          "left": "Begriff 4",
-          "right": "Betydning 4"
+          "left": "Seks måneder",
+          "right": "Fængselsdom"
         }
       ]
     },
@@ -4704,23 +4704,23 @@
       "type": "match_pairs",
       "text_id": "article_006",
       "level": "B2",
-      "question": "Match begreberne (tilpasses baseret på artikel)",
+      "question": "Match personer med deres rolle",
       "pairs": [
         {
-          "left": "Begriff 1",
-          "right": "Bedeutung 1"
+          "left": "Erik Bjørn Møller",
+          "right": "DF's partisekretær"
         },
         {
-          "left": "Begriff 2",
-          "right": "Bedeutung 2"
+          "left": "Thomas Rasmussen",
+          "right": "Udelukket politiker"
         },
         {
-          "left": "Begriff 3",
-          "right": "Betydning 3"
+          "left": "Ofret",
+          "right": "Mand med kognitivt handikap"
         },
         {
-          "left": "Begriff 4",
-          "right": "Betydning 4"
+          "left": "TV 2 Østjylland",
+          "right": "Afslørede historien"
         }
       ]
     },
@@ -4729,23 +4729,23 @@
       "type": "match_pairs",
       "text_id": "article_006",
       "level": "B2",
-      "question": "Match begreberne (tilpasses baseret på artikel)",
+      "question": "Match regler om valgbarhed",
       "pairs": [
         {
-          "left": "Begriff 1",
-          "right": "Bedeutung 1"
+          "left": "Tre år",
+          "right": "Normal ventetid efter straf"
         },
         {
-          "left": "Begriff 2",
-          "right": "Bedeutung 2"
+          "left": "Fem år",
+          "right": "Ved over 6 måneders fængsel"
         },
         {
-          "left": "Begriff 3",
-          "right": "Betydning 3"
+          "left": "1. januar",
+          "right": "Ny kommunalbestyrelse starter"
         },
         {
-          "left": "Begriff 4",
-          "right": "Betydning 4"
+          "left": "To mandater",
+          "right": "DF's oprindelige antal"
         }
       ]
     },
@@ -4754,236 +4754,236 @@
       "type": "multiple_choice",
       "text_id": "article_007",
       "level": "B1",
-      "question": "Spørgsmål om 'AGF og FC Midtjylland brager sammen i pokalsemifinale' (tilpasses senere)",
+      "question": "Hvilke to hold skal mødes i pokalturneringens semifinale?",
       "options": [
-        "Mulighed 1",
-        "Mulighed 2",
-        "Mulighed 3",
-        "Mulighed 4"
+        "FC Midtjylland og AGF",
+        "FCK og Viborg",
+        "AGF og FCK",
+        "FC Nordsjælland og OB"
       ],
       "correct": 0,
-      "explanation": "Forklaring tilpasses baseret på artikel indhold"
+      "explanation": "FC Midtjylland skal duellere med AGF om en plads i finalen."
     },
     {
       "id": "ex_322",
       "type": "multiple_choice",
       "text_id": "article_007",
       "level": "B1",
-      "question": "Spørgsmål om 'AGF og FC Midtjylland brager sammen i pokalsemifinale' (tilpasses senere)",
+      "question": "Hvem skal FCK møde i semifinalen?",
       "options": [
-        "Mulighed 1",
-        "Mulighed 2",
-        "Mulighed 3",
-        "Mulighed 4"
+        "Viborg FF",
+        "AGF",
+        "FC Midtjylland",
+        "OB"
       ],
       "correct": 0,
-      "explanation": "Forklaring tilpasses baseret på artikel indhold"
+      "explanation": "I det andet semifinaleopgør skal FC København møde Viborg FF."
     },
     {
       "id": "ex_323",
       "type": "multiple_choice",
       "text_id": "article_007",
       "level": "B1",
-      "question": "Spørgsmål om 'AGF og FC Midtjylland brager sammen i pokalsemifinale' (tilpasses senere)",
+      "question": "Hvad var resultatet i FCM's kamp mod FC Nordsjælland?",
       "options": [
-        "Mulighed 1",
-        "Mulighed 2",
-        "Mulighed 3",
-        "Mulighed 4"
+        "FCM tabte 2-1 men gik videre",
+        "FCM vandt 2-1",
+        "FCM tabte 3-0",
+        "FCM spillede uafgjort"
       ],
       "correct": 0,
-      "explanation": "Forklaring tilpasses baseret på artikel indhold"
+      "explanation": "FC Midtjylland tabte uden 2-1 til FC Nordsjælland, men gik videre med en samlet sejr på 6-3."
     },
     {
       "id": "ex_324",
       "type": "multiple_choice",
       "text_id": "article_007",
       "level": "B1",
-      "question": "Spørgsmål om 'AGF og FC Midtjylland brager sammen i pokalsemifinale' (tilpasses senere)",
+      "question": "Hvad var AGF's samlede resultat mod OB?",
       "options": [
-        "Mulighed 1",
-        "Mulighed 2",
-        "Mulighed 3",
-        "Mulighed 4"
+        "Vandt hjemmekampen 3-1",
+        "Tabte begge kampe",
+        "Vandt 2-0",
+        "Spillede uafgjort"
       ],
       "correct": 0,
-      "explanation": "Forklaring tilpasses baseret på artikel indhold"
+      "explanation": "AGF besejrede hjemme OB med 3-1 efter at have tabt første kamp i Odense med 1-0."
     },
     {
       "id": "ex_325",
       "type": "multiple_choice",
       "text_id": "article_007",
       "level": "B1",
-      "question": "Spørgsmål om 'AGF og FC Midtjylland brager sammen i pokalsemifinale' (tilpasses senere)",
+      "question": "Hvornår spilles de første semifinaler?",
       "options": [
-        "Mulighed 1",
-        "Mulighed 2",
-        "Mulighed 3",
-        "Mulighed 4"
+        "11. og 12. februar",
+        "7. og 8. marts",
+        "14. maj",
+        "1. januar"
       ],
       "correct": 0,
-      "explanation": "Forklaring tilpasses baseret på artikel indhold"
+      "explanation": "De første semifinaler spilles 11. og 12. februar næste år."
     },
     {
       "id": "ex_326",
       "type": "multiple_choice",
       "text_id": "article_007",
       "level": "B2",
-      "question": "Spørgsmål om 'AGF og FC Midtjylland brager sammen i pokalsemifinale' (tilpasses senere)",
+      "question": "Hvornår løber returkampene af stablen?",
       "options": [
-        "Mulighed 1",
-        "Mulighed 2",
-        "Mulighed 3",
-        "Mulighed 4"
+        "7. og 8. marts",
+        "11. og 12. februar",
+        "14. maj",
+        "1. april"
       ],
       "correct": 0,
-      "explanation": "Forklaring tilpasses baseret på artikel indhold"
+      "explanation": "Returkampene løber af stablen 7. og 8. marts."
     },
     {
       "id": "ex_327",
       "type": "multiple_choice",
       "text_id": "article_007",
       "level": "B2",
-      "question": "Spørgsmål om 'AGF og FC Midtjylland brager sammen i pokalsemifinale' (tilpasses senere)",
+      "question": "Hvornår er der finale?",
       "options": [
-        "Mulighed 1",
-        "Mulighed 2",
-        "Mulighed 3",
-        "Mulighed 4"
+        "14. maj på Kristi himmelfartsdag",
+        "1. maj på Arbejdernes Kampdag",
+        "17. maj",
+        "7. marts"
       ],
       "correct": 0,
-      "explanation": "Forklaring tilpasses baseret på artikel indhold"
+      "explanation": "Der er finale i Parken den 14. maj på Kristi himmelfartsdag."
     },
     {
       "id": "ex_328",
       "type": "multiple_choice",
       "text_id": "article_007",
       "level": "B2",
-      "question": "Spørgsmål om 'AGF og FC Midtjylland brager sammen i pokalsemifinale' (tilpasses senere)",
+      "question": "Hvem er forsvarende pokalvindere?",
       "options": [
-        "Mulighed 1",
-        "Mulighed 2",
-        "Mulighed 3",
-        "Mulighed 4"
+        "FCK",
+        "FC Midtjylland",
+        "AGF",
+        "Viborg"
       ],
       "correct": 0,
-      "explanation": "Forklaring tilpasses baseret på artikel indhold"
+      "explanation": "FCK er forsvarende pokalvindere og er fortsat med i kapløbet om at genvinde trofæet."
     },
     {
       "id": "ex_329",
       "type": "multiple_choice",
       "text_id": "article_007",
       "level": "B2",
-      "question": "Spørgsmål om 'AGF og FC Midtjylland brager sammen i pokalsemifinale' (tilpasses senere)",
+      "question": "Hvad var resultatet i FCK's pokalfinale mod Silkeborg?",
       "options": [
-        "Mulighed 1",
-        "Mulighed 2",
-        "Mulighed 3",
-        "Mulighed 4"
+        "3-0",
+        "2-1",
+        "1-0",
+        "4-0"
       ],
       "correct": 0,
-      "explanation": "Forklaring tilpasses baseret på artikel indhold"
+      "explanation": "FCK vandt årets udgave af pokalturneringen med stensikre 3-0 over Silkeborg."
     },
     {
       "id": "ex_330",
       "type": "multiple_choice",
       "text_id": "article_007",
       "level": "B2",
-      "question": "Spørgsmål om 'AGF og FC Midtjylland brager sammen i pokalsemifinale' (tilpasses senere)",
+      "question": "Hvor blev pokalfinalen spillet?",
       "options": [
-        "Mulighed 1",
-        "Mulighed 2",
-        "Mulighed 3",
-        "Mulighed 4"
+        "På MCH Arena i Herning",
+        "I Parken i København",
+        "På MCH Arena i Aarhus",
+        "I Viborg"
       ],
       "correct": 0,
-      "explanation": "Forklaring tilpasses baseret på artikel indhold"
+      "explanation": "Finalen blev spillet på MCH Arena i Herning."
     },
     {
       "id": "ex_331",
       "type": "write_word",
       "text_id": "article_007",
       "level": "B1",
-      "question": "Udfyld: _______ (tilpasses baseret på artikel)",
-      "correct": "svar",
-      "hint": "Hint tilpasses"
+      "question": "Forårets semifinaler afvikles som _______.",
+      "correct": "dobbeltopgør",
+      "hint": "Hvilken type kamp?"
     },
     {
       "id": "ex_332",
       "type": "write_word",
       "text_id": "article_007",
       "level": "B1",
-      "question": "Udfyld: _______ (tilpasses baseret på artikel)",
-      "correct": "svar",
-      "hint": "Hint tilpasses"
+      "question": "AGF har _______ i første opgør mod FCM.",
+      "correct": "hjemmebane",
+      "hint": "Hvor spiller de første kamp?"
     },
     {
       "id": "ex_333",
       "type": "write_word",
       "text_id": "article_007",
       "level": "B1",
-      "question": "Udfyld: _______ (tilpasses baseret på artikel)",
-      "correct": "svar",
-      "hint": "Hint tilpasses"
+      "question": "Det står klart efter en _______ søndag aften.",
+      "correct": "lodtrækning",
+      "hint": "Hvordan blev modstanderne valgt?"
     },
     {
       "id": "ex_334",
       "type": "write_word",
       "text_id": "article_007",
       "level": "B1",
-      "question": "Udfyld: _______ (tilpasses baseret på artikel)",
-      "correct": "svar",
-      "hint": "Hint tilpasses"
+      "question": "FCK er fortsat med i _______ om at genvinde trofæet.",
+      "correct": "kapløbet",
+      "hint": "Hvad kaldes konkurrencen?"
     },
     {
       "id": "ex_335",
       "type": "write_word",
       "text_id": "article_007",
       "level": "B2",
-      "question": "Udfyld: _______ (tilpasses baseret på artikel)",
-      "correct": "svar",
-      "hint": "Hint tilpasses"
+      "question": "Begge kampe endte med en 1-0-sejr til FCK, så Viborg har _______ til gode.",
+      "correct": "revanche",
+      "hint": "Hvad vil Viborg have?"
     },
     {
       "id": "ex_336",
       "type": "write_word",
       "text_id": "article_007",
       "level": "B2",
-      "question": "Udfyld: _______ (tilpasses baseret på artikel)",
-      "correct": "svar",
-      "hint": "Hint tilpasses"
+      "question": "Der er finale i _______ den 14. maj.",
+      "correct": "Parken",
+      "hint": "Hvilket stadion?"
     },
     {
       "id": "ex_337",
       "type": "write_word",
       "text_id": "article_007",
       "level": "B2",
-      "question": "Udfyld: _______ (tilpasses baseret på artikel)",
-      "correct": "svar",
-      "hint": "Hint tilpasses"
+      "question": "FC Midtjylland gik videre med en _______ sejr på 6-3.",
+      "correct": "samlet",
+      "hint": "Hvilket adjektiv bruges om resultat over to kampe?"
     },
     {
       "id": "ex_338",
       "type": "match_pairs",
       "text_id": "article_007",
       "level": "B2",
-      "question": "Match begreberne (tilpasses baseret på artikel)",
+      "question": "Match holdene med deres modstandere",
       "pairs": [
         {
-          "left": "Begriff 1",
-          "right": "Bedeutung 1"
+          "left": "FC Midtjylland",
+          "right": "Møder AGF"
         },
         {
-          "left": "Begriff 2",
-          "right": "Bedeutung 2"
+          "left": "FCK",
+          "right": "Møder Viborg"
         },
         {
-          "left": "Begriff 3",
-          "right": "Betydning 3"
+          "left": "AGF",
+          "right": "Vandt 3-1 over OB"
         },
         {
-          "left": "Begriff 4",
-          "right": "Betydning 4"
+          "left": "FC Nordsjælland",
+          "right": "Vandt 2-1 over FCM"
         }
       ]
     },
@@ -4992,23 +4992,23 @@
       "type": "match_pairs",
       "text_id": "article_007",
       "level": "B2",
-      "question": "Match begreberne (tilpasses baseret på artikel)",
+      "question": "Match datoer med begivenheder",
       "pairs": [
         {
-          "left": "Begriff 1",
-          "right": "Bedeutung 1"
+          "left": "11.-12. februar",
+          "right": "Første semifinaler"
         },
         {
-          "left": "Begriff 2",
-          "right": "Bedeutung 2"
+          "left": "7.-8. marts",
+          "right": "Returkampe"
         },
         {
-          "left": "Begriff 3",
-          "right": "Betydning 3"
+          "left": "14. maj",
+          "right": "Finale i Parken"
         },
         {
-          "left": "Begriff 4",
-          "right": "Betydning 4"
+          "left": "Kristi himmelfartsdag",
+          "right": "Dag for finalen"
         }
       ]
     },
@@ -5017,23 +5017,23 @@
       "type": "match_pairs",
       "text_id": "article_007",
       "level": "B2",
-      "question": "Match begreberne (tilpasses baseret på artikel)",
+      "question": "Match hold med fakta",
       "pairs": [
         {
-          "left": "Begriff 1",
-          "right": "Bedeutung 1"
+          "left": "FCK",
+          "right": "Forsvarende pokalvinder"
         },
         {
-          "left": "Begriff 2",
-          "right": "Bedeutung 2"
+          "left": "Silkeborg",
+          "right": "Tabte 0-3 i finalen"
         },
         {
-          "left": "Begriff 3",
-          "right": "Betydning 3"
+          "left": "MCH Arena",
+          "right": "Finale-stadion sidste år"
         },
         {
-          "left": "Begriff 4",
-          "right": "Betydning 4"
+          "left": "Viborg",
+          "right": "Har revanche til gode"
         }
       ]
     },
@@ -5042,236 +5042,236 @@
       "type": "multiple_choice",
       "text_id": "article_008",
       "level": "B1",
-      "question": "Spørgsmål om 'Højlund sparker Napoli i italiensk Super Cup-finale' (tilpasses senere)",
+      "question": "Hvilket hold spiller Rasmus Højlund for?",
       "options": [
-        "Mulighed 1",
-        "Mulighed 2",
-        "Mulighed 3",
-        "Mulighed 4"
+        "Napoli",
+        "AC Milan",
+        "Inter",
+        "Bologna"
       ],
       "correct": 0,
-      "explanation": "Forklaring tilpasses baseret på artikel indhold"
+      "explanation": "Rasmus Højlund spiller for Napoli og var afgørende i deres sejr."
     },
     {
       "id": "ex_342",
       "type": "multiple_choice",
       "text_id": "article_008",
       "level": "B1",
-      "question": "Spørgsmål om 'Højlund sparker Napoli i italiensk Super Cup-finale' (tilpasses senere)",
+      "question": "Hvad var resultatet i kampen?",
       "options": [
-        "Mulighed 1",
-        "Mulighed 2",
-        "Mulighed 3",
-        "Mulighed 4"
+        "2-0 til Napoli",
+        "1-0 til Napoli",
+        "3-0 til Napoli",
+        "2-1 til Napoli"
       ],
       "correct": 0,
-      "explanation": "Forklaring tilpasses baseret på artikel indhold"
+      "explanation": "Napoli slog AC Milan med 2-0 i Super Cup-semifinalen."
     },
     {
       "id": "ex_343",
       "type": "multiple_choice",
       "text_id": "article_008",
       "level": "B1",
-      "question": "Spørgsmål om 'Højlund sparker Napoli i italiensk Super Cup-finale' (tilpasses senere)",
+      "question": "Hvad lavede Højlund i kampen?",
       "options": [
-        "Mulighed 1",
-        "Mulighed 2",
-        "Mulighed 3",
-        "Mulighed 4"
+        "Både scorede og assisterede",
+        "Kun scorede",
+        "Kun assisterede",
+        "Fik en advarsel"
       ],
       "correct": 0,
-      "explanation": "Forklaring tilpasses baseret på artikel indhold"
+      "explanation": "Rasmus Højlund både scorede og assisterede i kampen."
     },
     {
       "id": "ex_344",
       "type": "multiple_choice",
       "text_id": "article_008",
       "level": "B1",
-      "question": "Spørgsmål om 'Højlund sparker Napoli i italiensk Super Cup-finale' (tilpasses senere)",
+      "question": "Hvem scorede Napolis første mål?",
       "options": [
-        "Mulighed 1",
-        "Mulighed 2",
-        "Mulighed 3",
-        "Mulighed 4"
+        "David Neres",
+        "Rasmus Højlund",
+        "Mike Maignan",
+        "Lukaku"
       ],
       "correct": 0,
-      "explanation": "Forklaring tilpasses baseret på artikel indhold"
+      "explanation": "David Neres let kunne score i et tomt net efter Højlunds oplæg."
     },
     {
       "id": "ex_345",
       "type": "multiple_choice",
       "text_id": "article_008",
       "level": "B1",
-      "question": "Spørgsmål om 'Højlund sparker Napoli i italiensk Super Cup-finale' (tilpasses senere)",
+      "question": "Hvem er AC Milans keeper?",
       "options": [
-        "Mulighed 1",
-        "Mulighed 2",
-        "Mulighed 3",
-        "Mulighed 4"
+        "Mike Maignan",
+        "David Neres",
+        "Rasmus Højlund",
+        "Donnarumma"
       ],
       "correct": 0,
-      "explanation": "Forklaring tilpasses baseret på artikel indhold"
+      "explanation": "Mike Maignan er AC Milans keeper, som lavede flere redninger."
     },
     {
       "id": "ex_346",
       "type": "multiple_choice",
       "text_id": "article_008",
       "level": "B2",
-      "question": "Spørgsmål om 'Højlund sparker Napoli i italiensk Super Cup-finale' (tilpasses senere)",
+      "question": "Hvornår lavede Højlund oplæg til det første mål?",
       "options": [
-        "Mulighed 1",
-        "Mulighed 2",
-        "Mulighed 3",
-        "Mulighed 4"
+        "I det 39. minut",
+        "I det 45. minut",
+        "I det 60. minut",
+        "I det 20. minut"
       ],
       "correct": 0,
-      "explanation": "Forklaring tilpasses baseret på artikel indhold"
+      "explanation": "Højlund kom i centrum i det 39. minut, hvor han lagde op til målet."
     },
     {
       "id": "ex_347",
       "type": "multiple_choice",
       "text_id": "article_008",
       "level": "B2",
-      "question": "Spørgsmål om 'Højlund sparker Napoli i italiensk Super Cup-finale' (tilpasses senere)",
+      "question": "Hvor mange minutter efter pausen scorede Højlund?",
       "options": [
-        "Mulighed 1",
-        "Mulighed 2",
-        "Mulighed 3",
-        "Mulighed 4"
+        "18 minutter",
+        "15 minutter",
+        "20 minutter",
+        "25 minutter"
       ],
       "correct": 0,
-      "explanation": "Forklaring tilpasses baseret på artikel indhold"
+      "explanation": "Højlund fik sin revanche 18 minutter efter pausen."
     },
     {
       "id": "ex_348",
       "type": "multiple_choice",
       "text_id": "article_008",
       "level": "B2",
-      "question": "Spørgsmål om 'Højlund sparker Napoli i italiensk Super Cup-finale' (tilpasses senere)",
+      "question": "Hvad gjorde Højlunds skud?",
       "options": [
-        "Mulighed 1",
-        "Mulighed 2",
-        "Mulighed 3",
-        "Mulighed 4"
+        "Kyssede stolpen og gik i mål",
+        "Gik direkte i mål",
+        "Blev reddet",
+        "Gik over målet"
       ],
       "correct": 0,
-      "explanation": "Forklaring tilpasses baseret på artikel indhold"
+      "explanation": "Hans kraftfulde spark overlistede Maignan og strøg i mål efter at have kysset stolpen."
     },
     {
       "id": "ex_349",
       "type": "multiple_choice",
       "text_id": "article_008",
       "level": "B2",
-      "question": "Spørgsmål om 'Højlund sparker Napoli i italiensk Super Cup-finale' (tilpasses senere)",
+      "question": "Hvor afvikles Super Cuppen?",
       "options": [
-        "Mulighed 1",
-        "Mulighed 2",
-        "Mulighed 3",
-        "Mulighed 4"
+        "I Saudi-Arabien",
+        "I Italien",
+        "I England",
+        "I Frankrig"
       ],
       "correct": 0,
-      "explanation": "Forklaring tilpasses baseret på artikel indhold"
+      "explanation": "Super Cuppen bliver afviklet i Saudi-Arabien."
     },
     {
       "id": "ex_350",
       "type": "multiple_choice",
       "text_id": "article_008",
       "level": "B2",
-      "question": "Spørgsmål om 'Højlund sparker Napoli i italiensk Super Cup-finale' (tilpasses senere)",
+      "question": "Hvornår spilles finalen?",
       "options": [
-        "Mulighed 1",
-        "Mulighed 2",
-        "Mulighed 3",
-        "Mulighed 4"
+        "Mandag aften",
+        "Søndag aften",
+        "Lørdag aften",
+        "Fredag aften"
       ],
       "correct": 0,
-      "explanation": "Forklaring tilpasses baseret på artikel indhold"
+      "explanation": "Finalen bliver spillet mandag aften."
     },
     {
       "id": "ex_351",
       "type": "write_word",
       "text_id": "article_008",
       "level": "B1",
-      "question": "Udfyld: _______ (tilpasses baseret på artikel)",
-      "correct": "svar",
-      "hint": "Hint tilpasses"
+      "question": "Napoli er rykket et _______ nærmere et nyt trofæ.",
+      "correct": "skridt",
+      "hint": "Hvad tager man for at komme nærmere?"
     },
     {
       "id": "ex_352",
       "type": "write_word",
       "text_id": "article_008",
       "level": "B1",
-      "question": "Udfyld: _______ (tilpasses baseret på artikel)",
-      "correct": "svar",
-      "hint": "Hint tilpasses"
+      "question": "Den danske _______ var afgørende i kampen.",
+      "correct": "landsholdsangriber",
+      "hint": "Hvilken rolle har Højlund?"
     },
     {
       "id": "ex_353",
       "type": "write_word",
       "text_id": "article_008",
       "level": "B1",
-      "question": "Udfyld: _______ (tilpasses baseret på artikel)",
-      "correct": "svar",
-      "hint": "Hint tilpasses"
+      "question": "Højlund lagde op til et mål, mens han i anden halvleg selv kom på _______.",
+      "correct": "måltavlen",
+      "hint": "Hvor kommer man på når man scorer?"
     },
     {
       "id": "ex_354",
       "type": "write_word",
       "text_id": "article_008",
       "level": "B1",
-      "question": "Udfyld: _______ (tilpasses baseret på artikel)",
-      "correct": "svar",
-      "hint": "Hint tilpasses"
+      "question": "Han smed bolden fladt ind foran _______.",
+      "correct": "mål",
+      "hint": "Hvor smed han bolden ind?"
     },
     {
       "id": "ex_355",
       "type": "write_word",
       "text_id": "article_008",
       "level": "B2",
-      "question": "Udfyld: _______ (tilpasses baseret på artikel)",
-      "correct": "svar",
-      "hint": "Hint tilpasses"
+      "question": "Keeper Mike Maignan diskede op med en _______.",
+      "correct": "klasseredning",
+      "hint": "Hvilken type redning?"
     },
     {
       "id": "ex_356",
       "type": "write_word",
       "text_id": "article_008",
       "level": "B2",
-      "question": "Udfyld: _______ (tilpasses baseret på artikel)",
-      "correct": "svar",
-      "hint": "Hint tilpasses"
+      "question": "Højlund vendte af på sin _______ og havnede i en ret spids vinkel.",
+      "correct": "modspiller",
+      "hint": "Hvem vendte han af på?"
     },
     {
       "id": "ex_357",
       "type": "write_word",
       "text_id": "article_008",
       "level": "B2",
-      "question": "Udfyld: _______ (tilpasses baseret på artikel)",
-      "correct": "svar",
-      "hint": "Hint tilpasses"
+      "question": "Danskerens mål _______ spændingen i opgøret.",
+      "correct": "punkterede",
+      "hint": "Hvad gjorde målet ved spændingen?"
     },
     {
       "id": "ex_358",
       "type": "match_pairs",
       "text_id": "article_008",
       "level": "B2",
-      "question": "Match begreberne (tilpasses baseret på artikel)",
+      "question": "Match spillere med deres roller",
       "pairs": [
         {
-          "left": "Begriff 1",
-          "right": "Bedeutung 1"
+          "left": "Rasmus Højlund",
+          "right": "Scorede og assisterede"
         },
         {
-          "left": "Begriff 2",
-          "right": "Bedeutung 2"
+          "left": "David Neres",
+          "right": "Scorede første mål"
         },
         {
-          "left": "Begriff 3",
-          "right": "Betydning 3"
+          "left": "Mike Maignan",
+          "right": "AC Milans keeper"
         },
         {
-          "left": "Begriff 4",
-          "right": "Betydning 4"
+          "left": "Napoli",
+          "right": "Italiensk mesterhold"
         }
       ]
     },
@@ -5280,23 +5280,23 @@
       "type": "match_pairs",
       "text_id": "article_008",
       "level": "B2",
-      "question": "Match begreberne (tilpasses baseret på artikel)",
+      "question": "Match tidspunkter med begivenheder",
       "pairs": [
         {
-          "left": "Begriff 1",
-          "right": "Bedeutung 1"
+          "left": "39. minut",
+          "right": "Højlunds oplæg"
         },
         {
-          "left": "Begriff 2",
-          "right": "Bedeutung 2"
+          "left": "Første halvlegs tillæg",
+          "right": "Højlunds afslutning reddet"
         },
         {
-          "left": "Begriff 3",
-          "right": "Betydning 3"
+          "left": "18 min. efter pausen",
+          "right": "Højlunds mål"
         },
         {
-          "left": "Begriff 4",
-          "right": "Betydning 4"
+          "left": "Mandag aften",
+          "right": "Finale spilles"
         }
       ]
     },
@@ -5305,23 +5305,23 @@
       "type": "match_pairs",
       "text_id": "article_008",
       "level": "B2",
-      "question": "Match begreberne (tilpasses baseret på artikel)",
+      "question": "Match fakta om kampen",
       "pairs": [
         {
-          "left": "Begriff 1",
-          "right": "Bedeutung 1"
+          "left": "2-0",
+          "right": "Slutresultat"
         },
         {
-          "left": "Begriff 2",
-          "right": "Bedeutung 2"
+          "left": "Super Cup-semifinale",
+          "right": "Type kamp"
         },
         {
-          "left": "Begriff 3",
-          "right": "Betydning 3"
+          "left": "Saudi-Arabien",
+          "right": "Afviklingssted"
         },
         {
-          "left": "Begriff 4",
-          "right": "Betydning 4"
+          "left": "Bologna eller Inter",
+          "right": "Mulig finalmodstander"
         }
       ]
     },
@@ -5330,236 +5330,236 @@
       "type": "multiple_choice",
       "text_id": "article_009",
       "level": "B1",
-      "question": "Spørgsmål om 'Belgisk klub fyrer træneren få dage efter nederlag til FCM' (tilpasses senere)",
+      "question": "Hvilken træner blev fyret?",
       "options": [
-        "Mulighed 1",
-        "Mulighed 2",
-        "Mulighed 3",
-        "Mulighed 4"
+        "Thorsten Fink",
+        "Domenico Olivieri",
+        "Michel Ribeiro",
+        "Sebastian Hahn"
       ],
       "correct": 0,
-      "explanation": "Forklaring tilpasses baseret på artikel indhold"
+      "explanation": "Thorsten Fink har fået sparket som cheftræner i Genk."
     },
     {
       "id": "ex_362",
       "type": "multiple_choice",
       "text_id": "article_009",
       "level": "B1",
-      "question": "Spørgsmål om 'Belgisk klub fyrer træneren få dage efter nederlag til FCM' (tilpasses senere)",
+      "question": "Hvilken klub fyrede træneren?",
       "options": [
-        "Mulighed 1",
-        "Mulighed 2",
-        "Mulighed 3",
-        "Mulighed 4"
+        "Genk",
+        "FC Midtjylland",
+        "Hamburg",
+        "Brøndby"
       ],
       "correct": 0,
-      "explanation": "Forklaring tilpasses baseret på artikel indhold"
+      "explanation": "Den belgiske klub Genk fyrede træneren."
     },
     {
       "id": "ex_363",
       "type": "multiple_choice",
       "text_id": "article_009",
       "level": "B1",
-      "question": "Spørgsmål om 'Belgisk klub fyrer træneren få dage efter nederlag til FCM' (tilpasses senere)",
+      "question": "Hvilket hold tabte Genk til?",
       "options": [
-        "Mulighed 1",
-        "Mulighed 2",
-        "Mulighed 3",
-        "Mulighed 4"
+        "FC Midtjylland",
+        "FCK",
+        "AGF",
+        "Brøndby"
       ],
       "correct": 0,
-      "explanation": "Forklaring tilpasses baseret på artikel indhold"
+      "explanation": "Genk tabte 0-1 til FC Midtjylland i Europa League."
     },
     {
       "id": "ex_364",
       "type": "multiple_choice",
       "text_id": "article_009",
       "level": "B1",
-      "question": "Spørgsmål om 'Belgisk klub fyrer træneren få dage efter nederlag til FCM' (tilpasses senere)",
+      "question": "Hvad var resultatet i kampen?",
       "options": [
-        "Mulighed 1",
-        "Mulighed 2",
-        "Mulighed 3",
-        "Mulighed 4"
+        "0-1 til FC Midtjylland",
+        "1-0 til Genk",
+        "0-2 til FC Midtjylland",
+        "1-1"
       ],
       "correct": 0,
-      "explanation": "Forklaring tilpasses baseret på artikel indhold"
+      "explanation": "Genk tabte på udebane 0-1 til FC Midtjylland."
     },
     {
       "id": "ex_365",
       "type": "multiple_choice",
       "text_id": "article_009",
       "level": "B1",
-      "question": "Spørgsmål om 'Belgisk klub fyrer træneren få dage efter nederlag til FCM' (tilpasses senere)",
+      "question": "Hvor spilles kampen?",
       "options": [
-        "Mulighed 1",
-        "Mulighed 2",
-        "Mulighed 3",
-        "Mulighed 4"
+        "I Herning",
+        "I Genk",
+        "I Bruxelles",
+        "I Aarhus"
       ],
       "correct": 0,
-      "explanation": "Forklaring tilpasses baseret på artikel indhold"
+      "explanation": "Kampen blev spillet i Herning (FC Midtjyllands hjemmebane)."
     },
     {
       "id": "ex_366",
       "type": "multiple_choice",
       "text_id": "article_009",
       "level": "B2",
-      "question": "Spørgsmål om 'Belgisk klub fyrer træneren få dage efter nederlag til FCM' (tilpasses senere)",
+      "question": "Hvor mange dage efter nederlaget blev træneren fyret?",
       "options": [
-        "Mulighed 1",
-        "Mulighed 2",
-        "Mulighed 3",
-        "Mulighed 4"
+        "Fire dage",
+        "Tre dage",
+        "En uge",
+        "To dage"
       ],
       "correct": 0,
-      "explanation": "Forklaring tilpasses baseret på artikel indhold"
+      "explanation": "Fire dage efter nederlaget til FC Midtjylland blev Thorsten Fink fyret."
     },
     {
       "id": "ex_367",
       "type": "multiple_choice",
       "text_id": "article_009",
       "level": "B2",
-      "question": "Spørgsmål om 'Belgisk klub fyrer træneren få dage efter nederlag til FCM' (tilpasses senere)",
+      "question": "Hvad sagde Fink om presset, da han blev spurgt?",
       "options": [
-        "Mulighed 1",
-        "Mulighed 2",
-        "Mulighed 3",
-        "Mulighed 4"
+        "I Hamburg er der 50.000 flere fans",
+        "Det er ikke noget problem",
+        "Jeg føler intet pres",
+        "Jeg vil forlade klubben"
       ],
       "correct": 0,
-      "explanation": "Forklaring tilpasses baseret på artikel indhold"
+      "explanation": "Fink sagde: 'Tag til Hamburg, så vil du virkelig mærke et pres. Der er 50.000 flere fans på stadion der'."
     },
     {
       "id": "ex_368",
       "type": "multiple_choice",
       "text_id": "article_009",
       "level": "B2",
-      "question": "Spørgsmål om 'Belgisk klub fyrer træneren få dage efter nederlag til FCM' (tilpasses senere)",
+      "question": "Hvem overtager på midlertidig basis?",
       "options": [
-        "Mulighed 1",
-        "Mulighed 2",
-        "Mulighed 3",
-        "Mulighed 4"
+        "Domenico Olivieri og Michel Ribeiro",
+        "Thorsten Fink og Sebastian Hahn",
+        "Goran Kontic alene",
+        "En ny træner"
       ],
       "correct": 0,
-      "explanation": "Forklaring tilpasses baseret på artikel indhold"
+      "explanation": "Assistenterne Domenico Olivieri og Michel Ribeiro overtager på midlertidig basis."
     },
     {
       "id": "ex_369",
       "type": "multiple_choice",
       "text_id": "article_009",
       "level": "B2",
-      "question": "Spørgsmål om 'Belgisk klub fyrer træneren få dage efter nederlag til FCM' (tilpasses senere)",
+      "question": "Hvilken placering har holdet i den belgiske liga?",
       "options": [
-        "Mulighed 1",
-        "Mulighed 2",
-        "Mulighed 3",
-        "Mulighed 4"
+        "Syvendepladsen",
+        "Førstepladsen",
+        "Tiendepladsen",
+        "Femtepladsen"
       ],
       "correct": 0,
-      "explanation": "Forklaring tilpasses baseret på artikel indhold"
+      "explanation": "Holdet er på syvendepladsen i den belgiske liga."
     },
     {
       "id": "ex_370",
       "type": "multiple_choice",
       "text_id": "article_009",
       "level": "B2",
-      "question": "Spørgsmål om 'Belgisk klub fyrer træneren få dage efter nederlag til FCM' (tilpasses senere)",
+      "question": "Hvor gammel er Thorsten Fink?",
       "options": [
-        "Mulighed 1",
-        "Mulighed 2",
-        "Mulighed 3",
-        "Mulighed 4"
+        "58 år",
+        "50 år",
+        "60 år",
+        "55 år"
       ],
       "correct": 0,
-      "explanation": "Forklaring tilpasses baseret på artikel indhold"
+      "explanation": "58-årige Fink var blot i tre klubber i sin karriere som aktiv."
     },
     {
       "id": "ex_371",
       "type": "write_word",
       "text_id": "article_009",
       "level": "B1",
-      "question": "Udfyld: _______ (tilpasses baseret på artikel)",
-      "correct": "svar",
-      "hint": "Hint tilpasses"
+      "question": "Genk skal på _______ efter en ny træner.",
+      "correct": "udkig",
+      "hint": "Hvad skal de søge?"
     },
     {
       "id": "ex_372",
       "type": "write_word",
       "text_id": "article_009",
       "level": "B1",
-      "question": "Udfyld: _______ (tilpasses baseret på artikel)",
-      "correct": "svar",
-      "hint": "Hint tilpasses"
+      "question": "Holdet tabte fire dage efter nederlaget i _______.",
+      "correct": "Europa League",
+      "hint": "Hvilken turnering?"
     },
     {
       "id": "ex_373",
       "type": "write_word",
       "text_id": "article_009",
       "level": "B1",
-      "question": "Udfyld: _______ (tilpasses baseret på artikel)",
-      "correct": "svar",
-      "hint": "Hint tilpasses"
+      "question": "Også Sebastian Hahn og Goran Kontic fra den øvrige _______ har fået sparket.",
+      "correct": "trænerstab",
+      "hint": "Hvilken gruppe?"
     },
     {
       "id": "ex_374",
       "type": "write_word",
       "text_id": "article_009",
       "level": "B1",
-      "question": "Udfyld: _______ (tilpasses baseret på artikel)",
-      "correct": "svar",
-      "hint": "Hint tilpasses"
+      "question": "Genk har endnu ikke en _______ på plads.",
+      "correct": "afløser",
+      "hint": "Hvem skal erstatte træneren?"
     },
     {
       "id": "ex_375",
       "type": "write_word",
       "text_id": "article_009",
       "level": "B2",
-      "question": "Udfyld: _______ (tilpasses baseret på artikel)",
-      "correct": "svar",
-      "hint": "Hint tilpasses"
+      "question": "Klubben tror ikke længere, at holdet er på rette _______.",
+      "correct": "vej",
+      "hint": "Hvilket substantiv om retning?"
     },
     {
       "id": "ex_376",
       "type": "write_word",
       "text_id": "article_009",
       "level": "B2",
-      "question": "Udfyld: _______ (tilpasses baseret på artikel)",
-      "correct": "svar",
-      "hint": "Hint tilpasses"
+      "question": "Fink var blot i tre klubber i sin lange _______ som aktiv.",
+      "correct": "karriere",
+      "hint": "Hvad kaldes en spillers tid som professionel?"
     },
     {
       "id": "ex_377",
       "type": "write_word",
       "text_id": "article_009",
       "level": "B2",
-      "question": "Udfyld: _______ (tilpasses baseret på artikel)",
-      "correct": "svar",
-      "hint": "Hint tilpasses"
+      "question": "På grund af det ustabile niveau i præstationerne tror klubben på, at holdet ikke længere er på _______ vej.",
+      "correct": "rette",
+      "hint": "Hvilket adjektiv?"
     },
     {
       "id": "ex_378",
       "type": "match_pairs",
       "text_id": "article_009",
       "level": "B2",
-      "question": "Match begreberne (tilpasses baseret på artikel)",
+      "question": "Match personer med deres roller",
       "pairs": [
         {
-          "left": "Begriff 1",
-          "right": "Bedeutung 1"
+          "left": "Thorsten Fink",
+          "right": "Fyret cheftræner"
         },
         {
-          "left": "Begriff 2",
-          "right": "Bedeutung 2"
+          "left": "Domenico Olivieri",
+          "right": "Midlertidig assistent"
         },
         {
-          "left": "Begriff 3",
-          "right": "Betydning 3"
+          "left": "Michel Ribeiro",
+          "right": "Midlertidig assistent"
         },
         {
-          "left": "Begriff 4",
-          "right": "Betydning 4"
+          "left": "Sebastian Hahn",
+          "right": "Fyret fra trænerstab"
         }
       ]
     },
@@ -5568,23 +5568,23 @@
       "type": "match_pairs",
       "text_id": "article_009",
       "level": "B2",
-      "question": "Match begreberne (tilpasses baseret på artikel)",
+      "question": "Match fakta om Fink",
       "pairs": [
         {
-          "left": "Begriff 1",
-          "right": "Bedeutung 1"
+          "left": "58 år",
+          "right": "Finks alder"
         },
         {
-          "left": "Begriff 2",
-          "right": "Bedeutung 2"
+          "left": "Tre klubber",
+          "right": "Som aktiv spiller"
         },
         {
-          "left": "Begriff 3",
-          "right": "Betydning 3"
+          "left": "Hamburg",
+          "right": "Eksempel på pres"
         },
         {
-          "left": "Begriff 4",
-          "right": "Betydning 4"
+          "left": "Midtbanespiller",
+          "right": "Position som aktiv"
         }
       ]
     },
@@ -5593,23 +5593,23 @@
       "type": "match_pairs",
       "text_id": "article_009",
       "level": "B2",
-      "question": "Match begreberne (tilpasses baseret på artikel)",
+      "question": "Match lande med Finks trænerjob",
       "pairs": [
         {
-          "left": "Begriff 1",
-          "right": "Bedeutung 1"
+          "left": "Tyskland",
+          "right": "Har trænet klubber her"
         },
         {
-          "left": "Begriff 2",
-          "right": "Bedeutung 2"
+          "left": "Schweiz",
+          "right": "Har trænet klubber her"
         },
         {
-          "left": "Begriff 3",
-          "right": "Betydning 3"
+          "left": "Japan",
+          "right": "Har trænet klubber her"
         },
         {
-          "left": "Begriff 4",
-          "right": "Betydning 4"
+          "left": "Belgien",
+          "right": "Genk"
         }
       ]
     },
@@ -5618,236 +5618,236 @@
       "type": "multiple_choice",
       "text_id": "article_010",
       "level": "B1",
-      "question": "Spørgsmål om 'Den blev forbudt, men måske har vi brug for den nu' (tilpasses senere)",
+      "question": "Hvad handler artiklen om?",
       "options": [
-        "Mulighed 1",
-        "Mulighed 2",
-        "Mulighed 3",
-        "Mulighed 4"
+        "Julebukken og dens betydning",
+        "Julemad og traditioner",
+        "Julegaver og shopping",
+        "Juleferie og rejser"
       ],
       "correct": 0,
-      "explanation": "Forklaring tilpasses baseret på artikel indhold"
+      "explanation": "Artiklen handler om julebukken og dens rolle i en mere meningsfuld jul."
     },
     {
       "id": "ex_382",
       "type": "multiple_choice",
       "text_id": "article_010",
       "level": "B1",
-      "question": "Spørgsmål om 'Den blev forbudt, men måske har vi brug for den nu' (tilpasses senere)",
+      "question": "Hvornår blev traditionen med bukkemaske forbudt i Danmark?",
       "options": [
-        "Mulighed 1",
-        "Mulighed 2",
-        "Mulighed 3",
-        "Mulighed 4"
+        "I 1660'erne",
+        "I 1960'erne",
+        "I 1760'erne",
+        "I 1860'erne"
       ],
       "correct": 0,
-      "explanation": "Forklaring tilpasses baseret på artikel indhold"
+      "explanation": "Traditionen blev forbudt i Danmark i 1660'erne."
     },
     {
       "id": "ex_383",
       "type": "multiple_choice",
       "text_id": "article_010",
       "level": "B1",
-      "question": "Spørgsmål om 'Den blev forbudt, men måske har vi brug for den nu' (tilpasses senere)",
+      "question": "Hvorfor blev julebukken forbudt?",
       "options": [
-        "Mulighed 1",
-        "Mulighed 2",
-        "Mulighed 3",
-        "Mulighed 4"
+        "Den var hedensk og irrationel",
+        "Den var for farlig",
+        "Den var for dyr",
+        "Den var ulovlig"
       ],
       "correct": 0,
-      "explanation": "Forklaring tilpasses baseret på artikel indhold"
+      "explanation": "Julebukken repræsenterede noget 'hedensk' og 'irrationelt', som man fra officielt og kristent hold ikke ønskede at fremhæve."
     },
     {
       "id": "ex_384",
       "type": "multiple_choice",
       "text_id": "article_010",
       "level": "B1",
-      "question": "Spørgsmål om 'Den blev forbudt, men måske har vi brug for den nu' (tilpasses senere)",
+      "question": "Hvad associerede kirken bukken med?",
       "options": [
-        "Mulighed 1",
-        "Mulighed 2",
-        "Mulighed 3",
-        "Mulighed 4"
+        "Djævlen",
+        "Gud",
+        "Englene",
+        "Julenissen"
       ],
       "correct": 0,
-      "explanation": "Forklaring tilpasses baseret på artikel indhold"
+      "explanation": "Bukken blev af kirken associeret med djævlen."
     },
     {
       "id": "ex_385",
       "type": "multiple_choice",
       "text_id": "article_010",
       "level": "B1",
-      "question": "Spørgsmål om 'Den blev forbudt, men måske har vi brug for den nu' (tilpasses senere)",
+      "question": "I hvilke lande har traditionen levet videre?",
       "options": [
-        "Mulighed 1",
-        "Mulighed 2",
-        "Mulighed 3",
-        "Mulighed 4"
+        "Norge og Sverige",
+        "Finland og Island",
+        "Tyskland og Holland",
+        "England og Skotland"
       ],
       "correct": 0,
-      "explanation": "Forklaring tilpasses baseret på artikel indhold"
+      "explanation": "I Norge og Sverige har denne tradition fået lov at leve videre i en nedtonet version."
     },
     {
       "id": "ex_386",
       "type": "multiple_choice",
       "text_id": "article_010",
       "level": "B2",
-      "question": "Spørgsmål om 'Den blev forbudt, men måske har vi brug for den nu' (tilpasses senere)",
+      "question": "Hvad gør børn i Norge og Sverige?",
       "options": [
-        "Mulighed 1",
-        "Mulighed 2",
-        "Mulighed 3",
-        "Mulighed 4"
+        "Går fra hus til hus og spiller musik",
+        "Sælger julepynt",
+        "Synger salmer",
+        "Bager kager"
       ],
       "correct": 0,
-      "explanation": "Forklaring tilpasses baseret på artikel indhold"
+      "explanation": "Børn går nogle steder fra hus til hus og spiller musik og opfører små sketches til gengæld for snacks og godbidder."
     },
     {
       "id": "ex_387",
       "type": "multiple_choice",
       "text_id": "article_010",
       "level": "B2",
-      "question": "Spørgsmål om 'Den blev forbudt, men måske har vi brug for den nu' (tilpasses senere)",
+      "question": "Hvad forventer voksne at blive trakteret med?",
       "options": [
-        "Mulighed 1",
-        "Mulighed 2",
-        "Mulighed 3",
-        "Mulighed 4"
+        "Øl, akvavit, cognac og kaffe",
+        "The og kage",
+        "Vin og ost",
+        "Sodavand og chips"
       ],
       "correct": 0,
-      "explanation": "Forklaring tilpasses baseret på artikel indhold"
+      "explanation": "Voksne forventer at blive trakteret med øl, akvavit, cognac og kaffe."
     },
     {
       "id": "ex_388",
       "type": "multiple_choice",
       "text_id": "article_010",
       "level": "B2",
-      "question": "Spørgsmål om 'Den blev forbudt, men måske har vi brug for den nu' (tilpasses senere)",
+      "question": "Hvem skrev tragedien 'Bacchanterne'?",
       "options": [
-        "Mulighed 1",
-        "Mulighed 2",
-        "Mulighed 3",
-        "Mulighed 4"
+        "Euripides",
+        "Sokrates",
+        "Platon",
+        "Aristoteles"
       ],
       "correct": 0,
-      "explanation": "Forklaring tilpasses baseret på artikel indhold"
+      "explanation": "Den græske tragediedigter Euripides skrev 'Bacchanterne'."
     },
     {
       "id": "ex_389",
       "type": "multiple_choice",
       "text_id": "article_010",
       "level": "B2",
-      "question": "Spørgsmål om 'Den blev forbudt, men måske har vi brug for den nu' (tilpasses senere)",
+      "question": "Hvem er guden for vin og ekstase?",
       "options": [
-        "Mulighed 1",
-        "Mulighed 2",
-        "Mulighed 3",
-        "Mulighed 4"
+        "Bacchus eller Dionysos",
+        "Zeus",
+        "Apollo",
+        "Hermes"
       ],
       "correct": 0,
-      "explanation": "Forklaring tilpasses baseret på artikel indhold"
+      "explanation": "Bacchus eller Dionysos er guden for vin og ekstase."
     },
     {
       "id": "ex_390",
       "type": "multiple_choice",
       "text_id": "article_010",
       "level": "B2",
-      "question": "Spørgsmål om 'Den blev forbudt, men måske har vi brug for den nu' (tilpasses senere)",
+      "question": "Hvad betyder 'ekstasis' på græsk?",
       "options": [
-        "Mulighed 1",
-        "Mulighed 2",
-        "Mulighed 3",
-        "Mulighed 4"
+        "At være/træde uden for sig selv",
+        "At være glad",
+        "At danse",
+        "At synge"
       ],
       "correct": 0,
-      "explanation": "Forklaring tilpasses baseret på artikel indhold"
+      "explanation": "På græsk betyder ekstasis 'at være/træde uden for sig selv'."
     },
     {
       "id": "ex_391",
       "type": "write_word",
       "text_id": "article_010",
       "level": "B1",
-      "question": "Udfyld: _______ (tilpasses baseret på artikel)",
-      "correct": "svar",
-      "hint": "Hint tilpasses"
+      "question": "Julebukken åbner døren til en magisk og mere _______ verden.",
+      "correct": "menneskelig",
+      "hint": "Hvilken slags verden?"
     },
     {
       "id": "ex_392",
       "type": "write_word",
       "text_id": "article_010",
       "level": "B1",
-      "question": "Udfyld: _______ (tilpasses baseret på artikel)",
-      "correct": "svar",
-      "hint": "Hint tilpasses"
+      "question": "Julen er en invitation til at rejse ind i os selv for bedre at _______ os selv.",
+      "correct": "forstå",
+      "hint": "Hvad skal vi gøre ved os selv?"
     },
     {
       "id": "ex_393",
       "type": "write_word",
       "text_id": "article_010",
       "level": "B1",
-      "question": "Udfyld: _______ (tilpasses baseret på artikel)",
-      "correct": "svar",
-      "hint": "Hint tilpasses"
+      "question": "Bukkemaskeraden var ofte forbundet med at vende op og ned på _______.",
+      "correct": "møblerne",
+      "hint": "Hvad vendte de op og ned på?"
     },
     {
       "id": "ex_394",
       "type": "write_word",
       "text_id": "article_010",
-      "level": "B1",
-      "question": "Udfyld: _______ (tilpasses baseret på artikel)",
-      "correct": "svar",
-      "hint": "Hint tilpasses"
+      "level": "B2",
+      "question": "Det menneskelige følelsesliv er gennemtrængt af magiske og _______ reaktioner.",
+      "correct": "irrationelle",
+      "hint": "Hvilken type reaktioner?"
     },
     {
       "id": "ex_395",
       "type": "write_word",
       "text_id": "article_010",
       "level": "B2",
-      "question": "Udfyld: _______ (tilpasses baseret på artikel)",
-      "correct": "svar",
-      "hint": "Hint tilpasses"
+      "question": "Vi har behov for at få vendt op og ned på vores _______.",
+      "correct": "verden",
+      "hint": "Hvad skal vi vende op og ned på?"
     },
     {
       "id": "ex_396",
       "type": "write_word",
       "text_id": "article_010",
       "level": "B2",
-      "question": "Udfyld: _______ (tilpasses baseret på artikel)",
-      "correct": "svar",
-      "hint": "Hint tilpasses"
+      "question": "Vores rationalitet er _______.",
+      "correct": "overvurderet",
+      "hint": "Hvad er der galt med vores rationalitet?"
     },
     {
       "id": "ex_397",
       "type": "write_word",
       "text_id": "article_010",
       "level": "B2",
-      "question": "Udfyld: _______ (tilpasses baseret på artikel)",
-      "correct": "svar",
-      "hint": "Hint tilpasses"
+      "question": "Jean-Paul Sartre minder om, at følelseslivet er baseret på magiske _______.",
+      "correct": "relationer",
+      "hint": "Hvad er følelseslivet baseret på?"
     },
     {
       "id": "ex_398",
       "type": "match_pairs",
       "text_id": "article_010",
       "level": "B2",
-      "question": "Match begreberne (tilpasses baseret på artikel)",
+      "question": "Match begreber med deres forklaring",
       "pairs": [
         {
-          "left": "Begriff 1",
-          "right": "Bedeutung 1"
+          "left": "Julebukken",
+          "right": "Symbol på det magiske"
         },
         {
-          "left": "Begriff 2",
-          "right": "Bedeutung 2"
+          "left": "1660'erne",
+          "right": "Forbudt i Danmark"
         },
         {
-          "left": "Begriff 3",
-          "right": "Betydning 3"
+          "left": "Bukkemaske",
+          "right": "Hedensk tradition"
         },
         {
-          "left": "Begriff 4",
-          "right": "Betydning 4"
+          "left": "Djævlen",
+          "right": "Kirkens association"
         }
       ]
     },
@@ -5856,23 +5856,23 @@
       "type": "match_pairs",
       "text_id": "article_010",
       "level": "B2",
-      "question": "Match begreberne (tilpasses baseret på artikel)",
+      "question": "Match græske begreber",
       "pairs": [
         {
-          "left": "Begriff 1",
-          "right": "Bedeutung 1"
+          "left": "Euripides",
+          "right": "Skrev Bacchanterne"
         },
         {
-          "left": "Begriff 2",
-          "right": "Bedeutung 2"
+          "left": "Bacchus/Dionysos",
+          "right": "Gud for vin og ekstase"
         },
         {
-          "left": "Begriff 3",
-          "right": "Betydning 3"
+          "left": "Ekstasis",
+          "right": "Træde uden for sig selv"
         },
         {
-          "left": "Begriff 4",
-          "right": "Betydning 4"
+          "left": "Meden agan",
+          "right": "Med måde (Delfi)"
         }
       ]
     },
@@ -5881,23 +5881,23 @@
       "type": "match_pairs",
       "text_id": "article_010",
       "level": "B2",
-      "question": "Match begreberne (tilpasses baseret på artikel)",
+      "question": "Match filosoffer og forfattere",
       "pairs": [
         {
-          "left": "Begriff 1",
-          "right": "Bedeutung 1"
+          "left": "Jean-Paul Sartre",
+          "right": "Fransk filosof om magi"
         },
         {
-          "left": "Begriff 2",
-          "right": "Bedeutung 2"
+          "left": "Gabriel Garcia Marquez",
+          "right": "Hundrede Års Ensomhed"
         },
         {
-          "left": "Begriff 3",
-          "right": "Betydning 3"
+          "left": "Lars von Trier",
+          "right": "Riget"
         },
         {
-          "left": "Begriff 4",
-          "right": "Betydning 4"
+          "left": "Euripides",
+          "right": "5. århundrede f.v.t."
         }
       ]
     }
